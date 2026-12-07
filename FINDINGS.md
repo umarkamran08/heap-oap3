@@ -1,6 +1,6 @@
 # Findings: OpenAIAgents-Angular (OpenAI Agents SDK Python agent + CopilotKit Angular)
 Open doc defects only. Numbers are stable IDs (code cites `FINDINGS.md #N`); gaps are removed findings.
-Stack: `@copilotkit/angular` 0.6.0, `@copilotkit/runtime` 1.90.2 (`@copilotkit/core` 1.90.2), `@ag-ui/client` 1.0.5, `@angular/core` 22.3.0, agent: `ag-ui-openai-agents` 0.2.0, `openai-agents` 0.26.0, `fastapi`/`uvicorn` on Python 3.13 (uv), model gpt-4.1-mini; Node 26.7.0, npm 11, Windows 11 Pro. Docs: https://docs.copilotkit.ai/angular/openai-agents-python (snapshot 2026-11-20). Evidence: CI run 44708218250 (2026-11-20, scope=all); #14 CI run 45067665138 + local probe 2/2 (2026-11-23); all findings re-confirmed by CI probe run 46285441874 (2026-11-29, versions above, docs unchanged).
+Stack: `@copilotkit/angular` 0.6.0, `@copilotkit/runtime` 1.91.0 (`@copilotkit/core` 1.91.0; npm latest, CI 2026-12-07), `@ag-ui/client` 1.0.5, `@angular/core` 22.3.2, agent: `ag-ui-openai-agents` 0.2.0, `openai-agents` 0.26.2, `fastapi`/`uvicorn` on Python 3.13 (uv), model gpt-4.1-mini; Node 26.7.0, npm 11, Windows 11 Pro. Docs: https://docs.copilotkit.ai/angular/openai-agents-python (snapshot 2026-11-20). Evidence: CI run 44708218250 (2026-11-20, scope=all); #14 CI run 45067665138 + local probe 2/2 (2026-11-23); all findings re-confirmed by CI probe run 46285441874 (2026-11-29, versions above, docs unchanged).
 
 ## Dev blockers (seen with `ng serve` and normal use of the page)
 
