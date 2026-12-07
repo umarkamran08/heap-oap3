@@ -33,18 +33,18 @@ Stack: `@copilotkit/angular` 0.6.0, `@copilotkit/runtime` 1.91.0 (`@copilotkit/c
 ### [Shared State](https://docs.copilotkit.ai/angular/openai-agents-python/shared-state)
 **#9 The agent never sees state written with `agent.setState`.**
 - **Doc:** "Click **Mark high priority**, then ask the agent for the current priority. It answers \"high\"."
-- **Result:** the panel shows `Priority: high`; the agent replies "There is no priority currently set. Would you like me to help you set or check a specific priority?" (CI run 44708218250). The page shows only the Angular side; the adapter exposes state "through `shared_state()`", which only a backend tool can call, and no page shows one.
+- **Result:** the panel shows `Priority: high`; the agent replies "Could you please specify which priority you are referring to? For…" (CI run 47692790986, 2026-12-07). No Angular page shows the backend side (e.g. instructions or a tool that read `shared_state()`).
 
 ### [Pausing the Agent for Input](https://docs.copilotkit.ai/angular/openai-agents-python/human-in-the-loop/useInterrupt)
-**#11 No backend that pauses is shown, and the interrupt payload is undocumented.**
-- **Doc:** "When the backend agent pauses for input" and `injectInterrupt<ReviewRequest>("default")`.
+**#11 No backend that pauses is shown, and no backend that emits the payload is shown.**
+- **Doc:** "When the backend agent pauses for input" and `injectInterrupt<ReviewRequest>("default")`. The `ReviewRequest` type (`title`, `choices`) is on the page; no backend that emits this payload is shown.
 - **Result:** the quickstart's `default` agent never interrupts, so nothing appears.
 
 ### [Headless UI](https://docs.copilotkit.ai/angular/openai-agents-python/custom-look-and-feel/headless-ui)
 **#14 The page's headless chat does not compile with `ng serve` on today's packages.**
 - **Doc:** `await this.copilotKit.core.runAgent({ agent });` (agent from `injectAgentStore("default")`), with the quickstart's `npm install @copilotkit/angular @angular/cdk @copilotkit/runtime`.
 - **Error:** `TS2739: Type 'AbstractAgent' is missing the following properties from type 'AbstractAgent': _threadId, _maxEnforcedEntries, maxEnforcedEntries` at the `runAgent` line; `ng serve` never serves the app.
-- Cause: `@copilotkit/angular` 0.6.0 pins `@ag-ui/client` 1.0.2, while `@copilotkit/core` (`^1.79.1`, now 1.90.2) uses `@ag-ui/client` 1.0.5. Reproduced with the doc's install alone in an empty folder. Worked on 2026-11-20 (`@copilotkit/core` 1.85.0).
+- Cause: `@copilotkit/angular` 0.6.0 pins `@ag-ui/client` 1.0.2, while `@copilotkit/core` (`^1.79.1`, now 1.91.0) uses `@ag-ui/client` 1.0.5. Reproduced with the doc's install alone in an empty folder. Worked on 2026-11-20 (`@copilotkit/core` 1.85.0).
 - HARNESS: the page runs in its own app (`frontend-headless/`, :4291, unpatched) because the compile error took the whole frontend down.
 
 ### [Headless Interrupts](https://docs.copilotkit.ai/angular/openai-agents-python/human-in-the-loop/headless)
@@ -73,7 +73,7 @@ Stack: `@copilotkit/angular` 0.6.0, `@copilotkit/runtime` 1.91.0 (`@copilotkit/c
 - WebMCP (doc change 2026-12-07): "Keep one tool private" shows only a React `DeleteOrder.tsx` (`useFrontendTool` from `@copilotkit/react-core/v2`) on the Angular page, and "Expose every tool" sets `defaultWebMCPTools: true` in `provideCopilotKit`, which `@copilotkit/angular` 0.6.0 (latest) doesn't have (TS2353, not in `CopilotKitConfig`); both kept verbatim in `frontend/doc-verbatim/webmcp/`. Per-tool `webmcp` (the page's main path) is unaffected.
 - Authentication: `readSessionToken()` and `verifySession()` are never defined.
 - MCP Apps, Open Generative UI: `runtimeUrl: "/api/copilotkit"` assumes a same-origin runtime the Angular setup doesn't have.
-- Sub-agents: `demo_agents._common` (`MODEL`, `chat_settings`) is never shown, and the agent is never registered or served.
+- Sub-agents: `demo_agents._common` (`MODEL`, `chat_settings`) is not on the page (only in the linked showcase repo), and the agent is never registered or served.
 - Headless Threads: the page never says the list needs a CopilotKit Intelligence runtime or where its key goes; `selectedThreadId` is never defined.
 - Agent Read-Only Context: no backend step shown; works anyway (the adapter adds the context to the instructions; the agent named Ada, Europe/London, record-42).
 - Sub-agents: links to `/angular/openai-agents-python/shared-state/streaming`, which is a 404.

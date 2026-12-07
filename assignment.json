@@ -644,7 +644,6 @@
     "note": [
      "page says add openGenerativeUI with sandboxFunctions and the agent streams sandboxed html into the chat",
      "asked for 3 filter buttons,no sandbox iframe ever shows,agent just writes html buttons into the message and they dont do anything",
-     "asked straight out and the agent says it has no generatesandboxedui tool",
      "page only shows the angular provider,nothing about turning open generative ui on in the runtime"
     ]
    }
@@ -765,7 +764,7 @@
     11
    ],
    "notes": [
-    "Issue: no backend that pauses is shown; interrupt payload shape never given."
+    "Issue: no backend that pauses is shown; no backend that emits the ReviewRequest payload is shown."
    ],
    "block": null,
    "links": [
@@ -792,14 +791,14 @@
      },
      {
       "text": "injectInterrupt<ReviewRequest>(\"default\")",
-      "caption": "The default (quickstart) agent never interrupts; payload shape (title, choices) never shown"
+      "caption": "The default (quickstart) agent never interrupts; no backend that emits this payload is shown (the ReviewRequest type is on the page)"
      }
     ],
     "note": [
      "page says when the backend agent pauses injectInterrupt gives u the pending decision",
      "no openai agents backend that pauses is shown anywhere",
      "injectInterrupt default watches the quickstart agent which never interrupts",
-     "payload shape with title and choices is never given either"
+     "no backend that sends the title and choices payload is shown either"
     ]
    }
   },
@@ -870,9 +869,9 @@
     {
      "text": "WebMCP - Angular",
      "clip": "OAP-angular-21-WebMcp",
-     "loom": "https://www.loom.com/share/f78183fd21c84c00864e47ae867dfec0",
+     "loom": "https://www.loom.com/share/a6ce7bf7efe04c2c8c9a0c56f4db6118",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ],
    "review": {
@@ -929,7 +928,7 @@
      "page says the ui renders a live delegation log while the supervisor delegates",
      "angular snippet is a class fragment,readDelegations subAgentRendererConfig SubAgentName never defined",
      "code tab only has react next.js files,no angular log",
-     "agent also needs demo_agents _common which is never shown"
+     "agent also needs demo_agents _common,only in the linked showcase repo"
     ]
    }
   },
