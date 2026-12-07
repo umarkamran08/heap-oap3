@@ -1,0 +1,9 @@
+{
+ "text": "So the page says the card shows the city and the tool result. The card renders, but the handler calls an api weather endpoint the page never shows, so it gets the app's own HTML back instead of weather, and you'd have to write your own weather API.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 15.79,
+ "file": "86b55c6ed6306c2f300d071b14af1ab7.mp3",
+ "clip": "OAP-angular-12-GenUiToolRendering",
+ "at": "notepad"
+}

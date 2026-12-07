@@ -1,0 +1,9 @@
+{
+ "text": "So the tool handler here fetches from an api weather route, and, umm, the page never gives you that route or says where it's supposed to come from.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 10.124,
+ "file": "512efeb760bbe5357bf59b6d8b659978.mp3",
+ "clip": "OAP-angular-12-GenUiToolRendering",
+ "at": "evidence"
+}

@@ -1,0 +1,9 @@
+{
+ "text": "I'm asking about the weather in Paris right now, so, umm, it should call the tool and show a card with the city and the weather.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 10.774,
+ "file": "c60c83453e8a559d63be6f7c1e6196cd.mp3",
+ "clip": "OAP-angular-12-GenUiToolRendering",
+ "at": "action"
+}

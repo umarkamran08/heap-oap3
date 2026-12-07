@@ -1,0 +1,9 @@
+{
+ "text": "So the page says pass your catalog and the chat renders your components. I only got plain text. The config uses a product catalog that's never defined, the catalog snippets have no imports either, and the page itself says without a catalog A2UI stays off.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 15.464,
+ "file": "bae3999e74aebc0cbb2ff936071a42ad.mp3",
+ "clip": "OAP-angular-13-A2ui",
+ "at": "notepad"
+}

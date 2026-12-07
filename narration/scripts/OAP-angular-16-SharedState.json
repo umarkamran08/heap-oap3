@@ -1,5 +1,6 @@
 {
  "clip": "OAP-angular-16-SharedState",
+ "page": "shared-state",
  "segments": [
   {
    "at": "doc",
@@ -7,11 +8,15 @@
   },
   {
    "at": "evidence",
-   "text": "It says after you mark it high priority, the agent will answer high."
+   "text": "It says after you click mark high priority, umm, you can ask the agent for the current priority and it'll answer high."
   },
   {
    "at": "ide",
-   "text": "This is my project, the Angular side is copied from the page."
+   "text": "This is my project, and the Angular side, umm, is copied from the page."
+  },
+  {
+   "at": "+",
+   "text": "Here's the chat component, and then the agent server."
   },
   {
    "at": "added",
@@ -30,29 +35,36 @@
    "text": "And how to start it, that's added as well."
   },
   {
+   "at": "versions",
+   "text": "And these are the versions I'm running."
+  },
+  {
    "at": "demo",
    "text": "Let's run it."
   },
   {
    "at": "action",
-   "text": "I'm setting it to high priority and then asking the agent about it."
+   "text": "I've set it to high priority, and now I'm asking the agent what the priority is, so, umm, it should say high."
   },
   {
    "at": "sent",
    "text": "Ok, it's answering."
   },
   {
+   "at": "waiting",
+   "text": "Hmm, give it a second."
+  },
+  {
    "at": "result",
-   "text": "The panel says high, but the agent has no idea."
+   "text": "The panel says high, but, uh, the agent can't tell which priority it is."
   },
   {
    "at": "notepad",
-   "text": "The state only lives in the browser, and the page shows nothing on the agent side that reads it."
+   "text": "So the page says click mark high priority and the agent answers high. The panel shows high, but the state never reaches the agent, nothing on the backend reads it, and the page only shows the Angular side, no backend step at all."
   },
   {
    "at": "+",
    "text": "Could someone look into this, please?"
   }
- ],
- "page": "shared-state"
+ ]
 }

@@ -17,6 +17,7 @@ import { runStandardAction, sendPrompt, waitForAgentResponseCompletion } from '.
 import { sleep } from '../core/overlays/cursor';
 import { mark } from '../core/timeline';
 import { voiceGate } from '../core/voice';
+import { beforeNotepad } from '../core/finding-flow';
 import { registerDocEvidence } from '../core/doc-evidence';
 import { attachImage } from './attach-image';
 import { glideClick, glideTo } from '../core/glide-click';
@@ -35,6 +36,7 @@ registerDocEvidence(FINDING_EVIDENCE);
 /** Pastes the finding note into Notepad (humanized), with timeline marks. */
 async function writeFindingNote(page: Page, note: string | undefined, fileName: string): Promise<void> {
   if (!note) return;
+  await beforeNotepad(page); // v2 finding flow only (AUTORECORDER §2c): a server's error terminal before the note
   await voiceGate('notepad'); // VOICE §4: the result line ends before Notepad opens
   mark('notepad');
   await openNotepad(page, fileName);

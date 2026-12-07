@@ -1,0 +1,9 @@
+{
+ "text": "So the page says add open generative UI and the agent streams sandboxed UI into the chat. No sandbox ever shows. The page only covers the Angular provider, nothing about turning this on in the runtime.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 13.746,
+ "file": "c5fe10e2b8dca7c111661eaccba83d34.mp3",
+ "clip": "OAP-angular-15-OpenGenerativeUi",
+ "at": "notepad"
+}

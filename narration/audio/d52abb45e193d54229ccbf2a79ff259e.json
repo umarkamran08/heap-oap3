@@ -1,0 +1,9 @@
+{
+ "text": "I'm asking for a flight from San Francisco to New York, using one of the catalog components, so, umm, it should render a flight card right in the chat.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 10.403,
+ "file": "d52abb45e193d54229ccbf2a79ff259e.mp3",
+ "clip": "OAP-angular-13-A2ui",
+ "at": "action"
+}

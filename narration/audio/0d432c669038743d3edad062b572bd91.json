@@ -1,0 +1,9 @@
+{
+ "text": "So the page says click mark high priority and the agent answers high. The panel shows high, but the state never reaches the agent, nothing on the backend reads it, and the page only shows the Angular side, no backend step at all.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 14.768,
+ "file": "0d432c669038743d3edad062b572bd91.mp3",
+ "clip": "OAP-angular-16-SharedState",
+ "at": "notepad"
+}
