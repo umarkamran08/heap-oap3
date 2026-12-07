@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-02T11:44:59.532Z",
+  "checkedAt": "2026-12-06T19:38:51.660Z",
   "root": "angular/openai-agents-python",
-  "state": "clean",
+  "state": "drift",
   "unknown": [],
   "pages": [
     {
@@ -170,7 +170,14 @@
       "url": "https://docs.copilotkit.ai/angular/openai-agents-python/webmcp",
       "tracked": true,
       "active": true,
-      "state": "same"
+      "state": "changed",
+      "kinds": [
+        "code",
+        "structure"
+      ],
+      "severity": "HIGH",
+      "added": 119,
+      "removed": 28
     }
   ],
   "sidebar": {
@@ -186,5 +193,16 @@
       "how": "linked from /angular/openai-agents-python/multi-agent/subagents"
     }
   ],
-  "held": []
+  "held": [
+    {
+      "docPath": "webmcp",
+      "ids": [],
+      "reasons": [
+        "HIGH code, structure (+119 / -28)"
+      ],
+      "labels": [
+        "WebMCP"
+      ]
+    }
+  ]
 }

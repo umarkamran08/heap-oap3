@@ -70,6 +70,7 @@ Stack: `@copilotkit/angular` 0.6.0, `@copilotkit/runtime` 1.91.0 (`@copilotkit/c
 - Components as Tools: no imports and no host component; the card has no styles ("INC-4711sev1").
 - Human-in-the-loop: the page never says where `ApprovalToolsService` is provided.
 - WebMCP: `searchOrders` is never defined (TS2304).
+- WebMCP (doc change 2026-12-07): "Keep one tool private" shows only a React `DeleteOrder.tsx` (`useFrontendTool` from `@copilotkit/react-core/v2`) on the Angular page, and "Expose every tool" sets `defaultWebMCPTools: true` in `provideCopilotKit`, which `@copilotkit/angular` 0.6.0 (latest) doesn't have (TS2353, not in `CopilotKitConfig`); both kept verbatim in `frontend/doc-verbatim/webmcp/`. Per-tool `webmcp` (the page's main path) is unaffected.
 - Authentication: `readSessionToken()` and `verifySession()` are never defined.
 - MCP Apps, Open Generative UI: `runtimeUrl: "/api/copilotkit"` assumes a same-origin runtime the Angular setup doesn't have.
 - Sub-agents: `demo_agents._common` (`MODEL`, `chat_settings`) is never shown, and the agent is never registered or served.

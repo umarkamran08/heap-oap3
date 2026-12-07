@@ -77,16 +77,6 @@
    "group": "Basics > Custom Look and Feel"
   },
   {
-   "url": "/angular/openai-agents-python/prebuilt-components/copilot-threads-drawer",
-   "name": "Threads Drawer",
-   "group": "Basics > Threads"
-  },
-  {
-   "url": "/angular/openai-agents-python/headless-threads",
-   "name": "Headless Threads",
-   "group": "Basics > Threads"
-  },
-  {
    "url": "/angular/openai-agents-python/generative-ui/tool-based",
    "name": "Components as Tools",
    "group": "Generative UI > Controlled"
@@ -95,6 +85,16 @@
    "url": "/angular/openai-agents-python/generative-ui/tool-rendering",
    "name": "Tool Call Rendering",
    "group": "Generative UI > Controlled"
+  },
+  {
+   "url": "/angular/openai-agents-python/prebuilt-components/copilot-threads-drawer",
+   "name": "Threads Drawer",
+   "group": "Basics > Threads"
+  },
+  {
+   "url": "/angular/openai-agents-python/headless-threads",
+   "name": "Headless Threads",
+   "group": "Basics > Threads"
   },
   {
    "url": "/angular/openai-agents-python/generative-ui/a2ui",
@@ -112,16 +112,6 @@
    "group": "Generative UI > Open-ended"
   },
   {
-   "url": "/angular/openai-agents-python/shared-state",
-   "name": "Shared State",
-   "group": "Interactivity > Shared state"
-  },
-  {
-   "url": "/angular/openai-agents-python/shared-state/agent-readonly",
-   "name": "Agent Read-Only Context",
-   "group": "Interactivity > Shared state"
-  },
-  {
    "url": "/angular/openai-agents-python/human-in-the-loop",
    "name": "HITL Overview",
    "group": "Interactivity > Human-in-the-loop"
@@ -135,6 +125,16 @@
    "url": "/angular/openai-agents-python/human-in-the-loop/headless",
    "name": "Headless Interrupts",
    "group": "Interactivity > Human-in-the-loop"
+  },
+  {
+   "url": "/angular/openai-agents-python/shared-state",
+   "name": "Shared State",
+   "group": "Interactivity > Shared state"
+  },
+  {
+   "url": "/angular/openai-agents-python/shared-state/agent-readonly",
+   "name": "Agent Read-Only Context",
+   "group": "Interactivity > Shared state"
   },
   {
    "url": "/angular/openai-agents-python/inspector",
