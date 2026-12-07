@@ -47,6 +47,10 @@
    "text": "And, uh, no card, it's just a plain text answer."
   },
   {
+   "at": "+",
+   "text": "So, umm, there's no A2UI surface anywhere in the chat, it just talks about the flight, uh, the way it would without any catalog at all, which is kind of what the page warned about."
+  },
+  {
    "at": "notepad",
    "text": "So the page says pass your catalog and the chat renders your components. I only got plain text. The config uses a product catalog that's never defined, the catalog snippets have no imports either, and the page itself says without a catalog A2UI stays off."
   },
