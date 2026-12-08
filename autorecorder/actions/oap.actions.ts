@@ -17,7 +17,7 @@ import { runStandardAction, sendPrompt, waitForAgentResponseCompletion } from '.
 import { sleep } from '../core/overlays/cursor';
 import { mark } from '../core/timeline';
 import { voiceGate } from '../core/voice';
-import { beforeNotepad, isFlowV2, showBuildError } from '../core/finding-flow';
+import { beforeNotepad } from '../core/finding-flow';
 import { registerDocEvidence } from '../core/doc-evidence';
 import { attachImage } from './attach-image';
 import { glideClick, glideTo } from '../core/glide-click';
@@ -429,25 +429,16 @@ export const runSlotsAction: PageActionHandler = async (page, config, _root, ctx
 
 /** Headless UI: type in the hand-written textarea, click Send, the reply appears as an article. */
 export const runHeadlessUiAction: PageActionHandler = async (page, config, _root, ctx) => {
-  // HARNESS: the demo lives in frontend-headless/ (:4291), whose verbatim code fails ng serve
-  // compile (FINDINGS.md #14); with no composer on screen the take ends with the finding.
-  const compileErr = 'Headless UI app never loaded: ng serve on :4291 failed to compile (TS2739 AbstractAgent on core.runAgent).';
-  if (isFlowV2()) {
-    // v2 shape `build` (AUTORECORDER §2c): the error page is what loads, so the `build-error` line goes on it.
-    const loaded = await page.locator('app-headless-chat textarea[aria-label="Message"]').first()
-      .waitFor({ state: 'visible', timeout: 6000 }).then(() => true).catch(() => false);
-    if (!loaded) {
-      await showBuildError(page, "TS2739: Type 'AbstractAgent' is missing the following properties (core.runAgent)");
-      return finish(page, config, ctx, compileErr);
-    }
-  } else await sleep(4000);
+  // HARNESS: the demo lives in its own app, frontend-headless/ (:4291), kept from FINDINGS #14 (resolved on 0.7.0).
+  await page.locator('app-headless-chat textarea[aria-label="Message"]').first()
+    .waitFor({ state: 'visible', timeout: 60000 }).catch(() => {});
   const sent = await sendPrompt(page, config.prompt, {
     timeoutMs: 15000,
     inputSelector: 'app-headless-chat textarea[aria-label="Message"]',
     submitSelector: 'app-headless-chat button:has-text("Send")',
     messageSelector: 'app-headless-chat article[data-role="assistant"]',
   }).then(() => true).catch(() => false);
-  if (!sent) return finish(page, config, ctx, compileErr);
+  if (!sent) return finish(page, config, ctx, 'The headless composer never accepted the prompt.');
   const replied = await page
     .waitForFunction(
       () => {

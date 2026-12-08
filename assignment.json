@@ -297,21 +297,19 @@
    "child": true,
    "docPath": "custom-look-and-feel/headless-ui",
    "reachable": "sidebar",
-   "status": "❌",
-   "findings": [
-    14
-   ],
+   "status": "✅",
+   "findings": [],
    "notes": [
-    "Issue: runAgent({ agent }) fails ng serve compile (TS2739 AbstractAgent), angular and core ship different ag-ui versions."
+    "Working"
    ],
    "block": null,
    "links": [
     {
-     "text": "Issue",
+     "text": "Headless UI",
      "clip": "OAP-angular-07-ClfHeadlessUi",
-     "loom": "https://www.loom.com/share/e783573f54e649718b0a3c49e81c7efb",
-     "narration": "narration/scripts/OAP-angular-07-ClfHeadlessUi.json",
-     "filmed": "2026-12-07"
+     "loom": null,
+     "narration": null,
+     "filmed": "2026-12-08"
     }
    ],
    "review": {
@@ -319,23 +317,7 @@
     "approvedAt": null,
     "by": null
    },
-   "probe": "CI run 45067665138 + local probe 2/2 fail (2026-11-23)",
-   "finding": {
-    "level": 1,
-    "evidence": [
-     {
-      "text": "await this.copilotKit.core.runAgent({ agent });",
-      "caption": "Fails ng serve: TS2739 AbstractAgent (@copilotkit/angular pins @ag-ui/client 1.0.2, @copilotkit/core uses 1.0.5)"
-     }
-    ],
-    "note": [
-     "page says build ur own chat with injectAgentStore and run it thru copilotKit.core.runAgent",
-     "with the code exactly as given ng serve never compiles,so the app doesnt even open",
-     "error ts2739 type abstractagent is missing _threadId,maxEnforcedEntries on the runAgent line",
-     "copilotkit angular pins ag-ui client 1.0.2 but copilotkit core it pulls in now uses 1.0.5,two different agent types",
-     "thats what u get today from the install line on the quickstart,page doesnt say any version"
-    ]
-   }
+   "probe": "CI run 47995328793 (compiled and replied on @copilotkit/angular 0.7.0)"
   },
   {
    "id": "threads-drawer",

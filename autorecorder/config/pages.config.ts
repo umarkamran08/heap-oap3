@@ -117,12 +117,11 @@ export const PAGES = definePages([
     videoName: 'ClfHeadlessUi',
     docPath: 'custom-look-and-feel/headless-ui',
     route: 'clf-headless-ui',
-    ideFile: 'frontend-headless/src/app/features/headless/headless-chat.component.ts', // HARNESS: isolated app (compile break)
+    ideFile: 'frontend-headless/src/app/features/headless/headless-chat.component.ts', // HARNESS: isolated app (kept since #14; compiles on @copilotkit/angular 0.7.0)
     startLine: 1,
     endLine: 45,
     prompt: 'Hi! Tell me a one-line fun fact about the moon.',
     waitAfterPromptMs: 3000,
-    demoMayError: true, // FINDINGS #14: the isolated app never compiles, the demo shows the browser error page
   },
   {
     id: 'threads-drawer',

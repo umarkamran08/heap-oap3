@@ -40,13 +40,6 @@ Stack: `@copilotkit/angular` 0.6.0, `@copilotkit/runtime` 1.91.0 (`@copilotkit/c
 - **Doc:** "When the backend agent pauses for input" and `injectInterrupt<ReviewRequest>("default")`. The `ReviewRequest` type (`title`, `choices`) is on the page; no backend that emits this payload is shown.
 - **Result:** the quickstart's `default` agent never interrupts, so nothing appears.
 
-### [Headless UI](https://docs.copilotkit.ai/angular/openai-agents-python/custom-look-and-feel/headless-ui)
-**#14 The page's headless chat does not compile with `ng serve` on today's packages.**
-- **Doc:** `await this.copilotKit.core.runAgent({ agent });` (agent from `injectAgentStore("default")`), with the quickstart's `npm install @copilotkit/angular @angular/cdk @copilotkit/runtime`.
-- **Error:** `TS2739: Type 'AbstractAgent' is missing the following properties from type 'AbstractAgent': _threadId, _maxEnforcedEntries, maxEnforcedEntries` at the `runAgent` line; `ng serve` never serves the app.
-- Cause: `@copilotkit/angular` 0.6.0 pins `@ag-ui/client` 1.0.2, while `@copilotkit/core` (`^1.79.1`, now 1.91.0) uses `@ag-ui/client` 1.0.5. Reproduced with the doc's install alone in an empty folder. Worked on 2026-11-20 (`@copilotkit/core` 1.85.0).
-- HARNESS: the page runs in its own app (`frontend-headless/`, :4291, unpatched) because the compile error took the whole frontend down.
-
 ### [Headless Interrupts](https://docs.copilotkit.ai/angular/openai-agents-python/human-in-the-loop/headless)
 **#12 The `ticketing` agent is never shown or registered.**
 - **Doc:** "When the backend agent emits an AG-UI interrupt" and `injectAgentStore("ticketing")`.
@@ -58,6 +51,16 @@ Stack: `@copilotkit/angular` 0.6.0, `@copilotkit/runtime` 1.91.0 (`@copilotkit/c
 - **Doc:** the Angular snippet calls `readDelegations(this.agentStore().state())` and `registerRenderToolCall(subAgentRendererConfig(name))` inside a class fragment; the Code tab ("OpenAI Agents SDK (Python): Sub-Agents live demo") has `page.tsx`, `delegation-log.tsx` and a Next.js `route.ts` only.
 - **Result:** `readDelegations`, `subAgentRendererConfig`, `SubAgentName`, `this.agentId`, `this.feature` are never defined; the snippet doesn't compile as given, so the page's main feature (the live delegation log) can't be built in Angular without writing it yourself.
 - **Confirmed by harness:** the verbatim `subagents.py` (with a HARNESS `demo_agents/_common.py` and a HARNESS `/subagents` mount) plus a HARNESS delegation log in `subagents-chat.component.ts` (CI run 44708218250).
+
+## Resolved
+
+### Resolved on @copilotkit/angular 0.7.0: [Headless UI](https://docs.copilotkit.ai/angular/openai-agents-python/custom-look-and-feel/headless-ui)
+**#14 The page's headless chat does not compile with `ng serve` on today's packages.**
+- **Doc:** `await this.copilotKit.core.runAgent({ agent });` (agent from `injectAgentStore("default")`), with the quickstart's `npm install @copilotkit/angular @angular/cdk @copilotkit/runtime`.
+- **Error:** `TS2739: Type 'AbstractAgent' is missing the following properties from type 'AbstractAgent': _threadId, _maxEnforcedEntries, maxEnforcedEntries` at the `runAgent` line; `ng serve` never serves the app.
+- Cause: `@copilotkit/angular` 0.6.0 pins `@ag-ui/client` 1.0.2, while `@copilotkit/core` (`^1.79.1`, now 1.91.0) uses `@ag-ui/client` 1.0.5. Reproduced with the doc's install alone in an empty folder. Worked on 2026-11-20 (`@copilotkit/core` 1.85.0).
+- HARNESS: the page runs in its own app (`frontend-headless/`, :4291, unpatched) because the compile error took the whole frontend down.
+- **Resolved:** compiles and replies on `@copilotkit/angular` 0.7.0 (CI run 47995328793, 2026-12-08); page marked ✅.
 
 ## Minor notes
 
