@@ -1,0 +1,9 @@
+{
+ "text": "So a card does show up, but, uh, what's inside it as the tool result isn't weather at all, it's a chunk of the app's own HTML page, because that route just doesn't exist.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 12.121,
+ "file": "f6bc72d0ccaed72b3284a085544874e6.mp3",
+ "clip": "OAP-angular-12-GenUiToolRendering",
+ "at": "result"
+}

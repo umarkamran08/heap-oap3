@@ -181,7 +181,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'gen-ui-tool-rendering',
+    id: 'gen-ui-tool-rendering', findingFlow: 'v2' /* run 3 2026-12-08, AUTORECORDER §2c */,
     name: 'Tool Call Rendering',
     videoName: 'GenUiToolRendering',
     docPath: 'generative-ui/tool-rendering',
@@ -198,7 +198,7 @@ export const PAGES = definePages([
     expectUi: expectUiFor('tool-card', { name: 'weather-card', selector: 'app-weather-card article' }),
   },
   {
-    id: 'a2ui',
+    id: 'a2ui', findingFlow: 'v2' /* run 3 2026-12-08, AUTORECORDER §2c */,
     name: 'A2UI',
     videoName: 'A2ui',
     docPath: 'generative-ui/a2ui',

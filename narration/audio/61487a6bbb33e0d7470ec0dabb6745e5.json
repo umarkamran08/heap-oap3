@@ -1,0 +1,9 @@
+{
+ "text": "And, uh, no card, the agent just answers in plain text.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.294,
+ "file": "61487a6bbb33e0d7470ec0dabb6745e5.mp3",
+ "clip": "OAP-angular-13-A2ui",
+ "at": "result"
+}
