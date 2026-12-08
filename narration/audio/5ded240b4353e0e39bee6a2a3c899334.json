@@ -1,0 +1,9 @@
+{
+ "text": "So, umm, there's no A2UI surface anywhere in the chat. It just says it found a flight, uh, and nothing gets rendered under it, no card, no buttons, nothing. Which is kind of exactly what the page warned about, without a catalog it all stays off.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 17.369,
+ "file": "5ded240b4353e0e39bee6a2a3c899334.mp3",
+ "clip": "OAP-angular-13-A2ui",
+ "at": "+"
+}

@@ -112,7 +112,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'clf-headless-ui', shape: 'build', findingFlow: 'v2' /* run 2 2026-12-08, AUTORECORDER §2c */,
+    id: 'clf-headless-ui',
     name: 'Headless UI',
     videoName: 'ClfHeadlessUi',
     docPath: 'custom-look-and-feel/headless-ui',

@@ -24,7 +24,7 @@
   },
   {
    "at": "added",
-   "text": "This component around the snippet wasn't on the page, so, umm, I added it myself, just the wrapper, so the handler has somewhere to live."
+   "text": "This component around the snippet wasn't on the page, so, umm, I added it myself. It's just the wrapper, uh, so the handler has somewhere to live, nothing else in it is mine."
   },
   {
    "at": "versions",
@@ -48,7 +48,7 @@
   },
   {
    "at": "result",
-   "text": "The card shows up, but uh, the result is just a chunk of the app's HTML, no weather at all."
+   "text": "The card shows up, with Paris in it, but uh, the result is just a big chunk of the app's own HTML page, no weather at all. And then the agent says, umm, it ran into an issue getting the weather."
   },
   {
    "at": "notepad",

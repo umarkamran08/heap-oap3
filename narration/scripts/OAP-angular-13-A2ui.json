@@ -48,7 +48,7 @@
   },
   {
    "at": "+",
-   "text": "So, umm, there's no A2UI surface anywhere in the chat, it just talks about the flight, uh, the way it would without any catalog at all, which is kind of what the page warned about."
+   "text": "So, umm, there's no A2UI surface anywhere in the chat. It just says it found a flight, uh, and nothing gets rendered under it, no card, no buttons, nothing. Which is kind of exactly what the page warned about, without a catalog it all stays off."
   },
   {
    "at": "notepad",
