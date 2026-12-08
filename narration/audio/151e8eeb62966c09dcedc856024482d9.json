@@ -1,0 +1,9 @@
+{
+ "text": "So the page says the UI renders a live delegation log while the supervisor delegates. But there's no Angular log you can build from it, the snippet's a fragment, and the agent also needs helper files that are only in the linked showcase repo.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 14.814,
+ "file": "151e8eeb62966c09dcedc856024482d9.mp3",
+ "clip": "OAP-angular-22-SubAgents",
+ "at": "notepad"
+}

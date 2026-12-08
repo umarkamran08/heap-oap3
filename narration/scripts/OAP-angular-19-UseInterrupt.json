@@ -1,30 +1,26 @@
 {
  "clip": "OAP-angular-19-UseInterrupt",
+ "page": "use-interrupt",
  "segments": [
   {
    "at": "doc",
-   "text": "Ok, this one's Pausing the Agent for Input, OpenAI Agents on Angular."
+   "text": "Ok, this one's Pausing the Agent for Input, OpenAI Agents on Angular, and umm, there's a problem here."
   },
   {
    "at": "evidence",
-   "text": "It says when the backend agent pauses, but the page never shows a backend that pauses."
+   "text": "It says, when the backend agent pauses for input, you get the pending decision. But, uh, the page never shows an OpenAI Agents backend that pauses, anywhere."
   },
   {
    "at": "evidence#2",
-   "text": "And this watches the default agent, which is the quickstart one, and it never interrupts. The payload shape isn't given either."
-  },
-  {
-   "at": "+",
-   "text": "So you'd have to write the whole interrupting agent yourself before this does anything."
+   "text": "And this watches the default agent, which is the quickstart one, and that one never interrupts. Umm, and no backend that sends this title and choices payload is shown either."
   },
   {
    "at": "notepad",
-   "text": "Basically the frontend is here, but the backend it depends on isn't."
+   "text": "So basically, the frontend is here, but the backend it depends on isn't. You'd have to write the whole interrupting agent yourself before this panel ever shows anything."
   },
   {
    "at": "+",
    "text": "Please take a look when you can."
   }
- ],
- "page": "use-interrupt"
+ ]
 }

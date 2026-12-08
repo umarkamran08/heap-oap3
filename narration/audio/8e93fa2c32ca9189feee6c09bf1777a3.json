@@ -1,0 +1,9 @@
+{
+ "text": "So the page says connect the backend, run the runtime and the Angular app, and the chat works. But the backend's a fragment, the common file has no imports, and Angular never gets a runtime server, so there's nothing here you can actually start.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 14.675,
+ "file": "8e93fa2c32ca9189feee6c09bf1777a3.mp3",
+ "clip": "OAP-angular-01-Quickstart",
+ "at": "notepad"
+}

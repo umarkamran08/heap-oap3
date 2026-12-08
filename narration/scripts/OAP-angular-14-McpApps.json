@@ -1,26 +1,22 @@
 {
  "clip": "OAP-angular-14-McpApps",
+ "page": "mcp-apps",
  "segments": [
   {
    "at": "doc",
-   "text": "So this is the MCP Apps page for OpenAI Agents in Angular, and something's missing."
+   "text": "So this is the MCP Apps page for OpenAI Agents in Angular, and, umm, something's missing on it."
   },
   {
    "at": "evidence",
-   "text": "All it gives you is provideMCPApps, and this line says requests go through the agent, but there's no MCP server and no runtime config shown."
-  },
-  {
-   "at": "+",
-   "text": "Without a server there's nothing that could ever return an app, so the page can't work as written."
+   "text": "All the page gives you is provide MCP apps, and this line says the requests go through the agent. But, uh, there's no MCP server, no runtime config, and no change to the agent shown anywhere, so nothing could ever return an app."
   },
   {
    "at": "notepad",
-   "text": "So only the browser half is here, the whole server side is missing."
+   "text": "So the page says add provide MCP apps and the chat renders the app resources an MCP server returns. Only the browser half is here. No MCP server, no runtime MCP apps config, no agent change, so nothing can ever return an app."
   },
   {
    "at": "+",
-   "text": "That's it from me on this one."
+   "text": "That's it from me on this one, thanks."
   }
- ],
- "page": "mcp-apps"
+ ]
 }

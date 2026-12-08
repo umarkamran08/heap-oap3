@@ -1,0 +1,9 @@
+{
+ "text": "So the page says build your own chat with inject agent store and run it through run agent. But the Angular package pins an older AG-UI client than the core package it pulls in, so there are two different agent types, and the page's code won't build. The page doesn't say any version either.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 17.415,
+ "file": "19cb10225678d7e380422584ea1d2f81.mp3",
+ "clip": "OAP-angular-07-ClfHeadlessUi",
+ "at": "notepad"
+}

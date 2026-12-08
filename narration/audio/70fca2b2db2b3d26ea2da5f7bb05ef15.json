@@ -1,0 +1,9 @@
+{
+ "text": "So basically, the frontend is here, but the backend it depends on isn't. You'd have to write the whole interrupting agent yourself before this panel ever shows anything.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 10.681,
+ "file": "70fca2b2db2b3d26ea2da5f7bb05ef15.mp3",
+ "clip": "OAP-angular-19-UseInterrupt",
+ "at": "notepad"
+}

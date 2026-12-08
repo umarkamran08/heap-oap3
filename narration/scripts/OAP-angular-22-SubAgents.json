@@ -1,30 +1,26 @@
 {
  "clip": "OAP-angular-22-SubAgents",
+ "page": "multi-agent-subagents",
  "segments": [
   {
    "at": "doc",
-   "text": "Ok, Sub-Agents for OpenAI Agents on Angular, and the frontend part has a problem."
+   "text": "Ok, Sub-Agents for OpenAI Agents on Angular, and umm, the frontend part has a problem."
   },
   {
    "at": "evidence",
-   "text": "This Angular snippet is just a piece of a class, readDelegations and the renderer config are never defined."
+   "text": "This Angular snippet is just a piece of a class. Read delegations, the renderer config and the sub agent name, uh, none of those are ever defined."
   },
   {
    "at": "evidence#2",
-   "text": "And the full source it points to in the Code tab is React and Next.js, not Angular."
-  },
-  {
-   "at": "+",
-   "text": "So there's no Angular delegation log you can build from this page."
+   "text": "And the full source it points to here, in the Code tab, is React and Next.js, umm, not Angular at all."
   },
   {
    "at": "notepad",
-   "text": "The agent's fine, it's the Angular log that's missing."
+   "text": "So the page says the UI renders a live delegation log while the supervisor delegates. But there's no Angular log you can build from it, the snippet's a fragment, and the agent also needs helper files that are only in the linked showcase repo."
   },
   {
    "at": "+",
    "text": "Anyway, please check it."
   }
- ],
- "page": "multi-agent-subagents"
+ ]
 }

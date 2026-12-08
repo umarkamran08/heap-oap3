@@ -122,6 +122,13 @@ export function notepadVoiceMs(): number {
   return Math.round((s + 1.2) * 1000); // a beat after the last word before the window closes
 }
 
+/** Timeline seconds at which the last placed script line ends (null: no plan, voice off, or no line placed). */
+export function voiceEndS(): number | null {
+  if (!plan || !enabled || !timelineNow()) return null;
+  const e = ends(plan, plan.segs.length).filter((x): x is number => x != null);
+  return e.length ? Math.max(...e) : null;
+}
+
 /** Call before the clip ends: waits until every script line has ended (+0.3 s), so no take cuts off the last line. */
 export async function voiceTail(): Promise<void> {
   if (!plan || !enabled || !timelineNow()) return;
@@ -137,7 +144,7 @@ export async function voiceTail(): Promise<void> {
  * `label` alone for the first) plus its `+` lines, counted from now; 0 when no line attaches or the
  * voice is off. The IDE holds an `added` selection this long (owner, 2026-11-25).
  */
-export function voiceHoldMs(label: string): number {
+export function voiceHoldMs(label: string, ownLineOnly = false): number {
   if (!plan || !enabled || !timelineNow()) return 0;
   const hits = timelineMarks().filter((m) => m.label === label);
   const n = hits.length;
@@ -145,7 +152,8 @@ export function voiceHoldMs(label: string): number {
   const i = plan.segs.findIndex((s) => s.at === `${label}#${n}` || (n === 1 && s.at === label));
   if (i < 0) return 0;
   let end = hits[n - 1].t + LEAD + plan.durs[i];
-  for (let k = i + 1; k < plan.segs.length && plan.segs[k].at === '+'; k++) end += FOLLOW_GAP + plan.durs[k];
+  // ownLineOnly (v2 IDE tab walk): the line itself, not its `+` lines (the walk goes on under them).
+  if (!ownLineOnly) for (let k = i + 1; k < plan.segs.length && plan.segs[k].at === '+'; k++) end += FOLLOW_GAP + plan.durs[k];
   return Math.max(0, Math.round((end + SAFETY - timelineNow()) * 1000));
 }
 

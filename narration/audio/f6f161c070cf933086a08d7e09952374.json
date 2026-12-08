@@ -1,0 +1,9 @@
+{
+ "text": "It says, when the backend agent pauses for input, you get the pending decision. But, uh, the page never shows an OpenAI Agents backend that pauses, anywhere.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 11.331,
+ "file": "f6f161c070cf933086a08d7e09952374.mp3",
+ "clip": "OAP-angular-19-UseInterrupt",
+ "at": "evidence"
+}

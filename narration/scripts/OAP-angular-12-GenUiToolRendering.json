@@ -1,25 +1,34 @@
 {
  "clip": "OAP-angular-12-GenUiToolRendering",
+ "page": "gen-ui-tool-rendering",
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, I'm on the Tool Rendering page, Angular with OpenAI Agents, and there's an issue."
+   "text": "Alright, I'm on the Tool Rendering page, Angular with OpenAI Agents, and there's an issue with it I want to show you."
   },
   {
    "at": "evidence",
-   "text": "The tool handler fetches from an api weather route, and, umm, the page never gives you that route."
+   "text": "So the tool handler here fetches from an api weather route, and, umm, the page never gives you that route or says where it's supposed to come from."
   },
   {
    "at": "evidence#2",
-   "text": "But it still promises the card shows the city and the result."
+   "text": "But further down it still promises the card shows loading, then the city and the tool result, so you'd expect real weather in there."
   },
   {
    "at": "ide",
-   "text": "This is my project, the handler is straight from the doc."
+   "text": "Ok, this is my project, and the handler you see here is, umm, copied straight from the doc."
+  },
+  {
+   "at": "+",
+   "text": "And here's the weather card component, also from the page."
   },
   {
    "at": "added",
-   "text": "This component around the snippet wasn't on the page, so I added it."
+   "text": "This component around the snippet wasn't on the page, so, umm, I added it myself, just the wrapper, so the handler has somewhere to live."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions I'm running."
   },
   {
    "at": "demo",
@@ -27,24 +36,27 @@
   },
   {
    "at": "action",
-   "text": "I'm asking about the weather in Paris."
+   "text": "I'm asking about the weather in Paris right now, so, umm, it should call the tool and show a card with the city and the weather."
   },
   {
    "at": "sent",
    "text": "It's working on it."
   },
   {
+   "at": "waiting",
+   "text": "Hmm, taking a bit."
+  },
+  {
    "at": "result",
-   "text": "The card shows up, but uh, the result is just a chunk of the app's HTML, no weather."
+   "text": "The card shows up, but uh, the result is just a chunk of the app's HTML, no weather at all."
   },
   {
    "at": "notepad",
-   "text": "So the handler calls an endpoint the page never shows, and the tool can't get real weather back."
+   "text": "So the page says the card shows the city and the tool result. The card renders, but the handler calls an api weather endpoint the page never shows, so it gets the app's own HTML back instead of weather, and you'd have to write your own weather API."
   },
   {
    "at": "+",
-   "text": "Please take a look at this."
+   "text": "Please take a look at this one."
   }
- ],
- "page": "gen-ui-tool-rendering"
+ ]
 }

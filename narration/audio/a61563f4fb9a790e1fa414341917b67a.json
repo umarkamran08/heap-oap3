@@ -1,0 +1,9 @@
+{
+ "text": "So the page says add provide MCP apps and the chat renders the app resources an MCP server returns. Only the browser half is here. No MCP server, no runtime MCP apps config, no agent change, so nothing can ever return an app.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 18.065,
+ "file": "a61563f4fb9a790e1fa414341917b67a.mp3",
+ "clip": "OAP-angular-14-McpApps",
+ "at": "notepad"
+}

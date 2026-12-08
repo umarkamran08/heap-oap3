@@ -1,0 +1,9 @@
+{
+ "text": "So the page says the store's interrupt controller holds the pending decision when the backend interrupts. The store code's fine on its own, but there's no agent behind it and nothing that ever interrupts.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 12.121,
+ "file": "d72df131b88919136a2fd394abb792c6.mp3",
+ "clip": "OAP-angular-20-HeadlessInterrupts",
+ "at": "notepad"
+}

@@ -1,42 +1,38 @@
 {
  "clip": "OAP-angular-07-ClfHeadlessUi",
+ "page": "clf-headless-ui",
  "segments": [
   {
    "at": "doc",
-   "text": "So this is the Headless UI page for OpenAI Agents with Angular, and it's broken right now."
+   "text": "So this is the Headless UI page for OpenAI Agents with Angular, and umm, it's broken right now, I want to show you."
   },
   {
    "at": "evidence",
-   "text": "This run agent line, umm, with today's packages it doesn't compile."
+   "text": "So this run agent line, straight from the page, is what breaks. With the packages you get today, uh, it just doesn't compile."
   },
   {
    "at": "ide",
-   "text": "Here's my app, the component is exactly what the page gives."
+   "text": "Here's my Angular app, and the headless chat component is exactly what the page gives, nothing changed."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
   },
   {
    "at": "demo",
-   "text": "Ok, let's try to open it."
+   "text": "Ok, let's try to open it, it should be my own little chat box."
   },
   {
-   "at": "action",
-   "text": "It should be my own chat box here."
-  },
-  {
-   "at": "+",
-   "text": "Taking a while."
-  },
-  {
-   "at": "error",
-   "text": "Yeah, the app never loads, the build fails on a type error."
+   "at": "build-error",
+   "text": "And yeah, the app never loads. The dev server fails with a type error, abstract agent is missing a bunch of properties, so it won't compile at all."
   },
   {
    "at": "notepad",
-   "text": "So the Angular package and the core package now bring two different agent types, and the page's code won't build."
+   "text": "So the page says build your own chat with inject agent store and run it through run agent. But the Angular package pins an older AG-UI client than the core package it pulls in, so there are two different agent types, and the page's code won't build. The page doesn't say any version either."
   },
   {
    "at": "+",
-   "text": "Hope you can get this one sorted."
+   "text": "Hope you can get this one sorted, thanks."
   }
- ],
- "page": "clf-headless-ui"
+ ]
 }
