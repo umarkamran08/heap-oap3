@@ -1,30 +1,21 @@
 {
  "clip": "OAP-angular-13-A2ui",
- "page": "a2ui",
  "segments": [
   {
    "at": "doc",
-   "text": "So this one's the A2UI page for OpenAI Agents on Angular, and, uh, it doesn't work as it's written."
+   "text": "So this one's the A2UI page for OpenAI Agents on Angular, and, uh, it doesn't work as is."
   },
   {
    "at": "evidence",
-   "text": "The config here passes a product catalog, and, umm, that product catalog is never defined anywhere on the page."
+   "text": "The config passes a product catalog that's never defined anywhere."
   },
   {
    "at": "evidence#2",
-   "text": "And the page itself says that without a catalog, A2UI just stays off, even when the runtime has it turned on."
+   "text": "And the page itself says without a catalog, A2UI just stays off."
   },
   {
    "at": "ide",
-   "text": "Here's my project, with the page's provider setup copied in as is."
-  },
-  {
-   "at": "+",
-   "text": "Then the definitions and the catalog snippets from the page, umm, and my app config where it all gets wired up."
-  },
-  {
-   "at": "versions",
-   "text": "And these are the versions I'm on."
+   "text": "Here's my project, with the page's provider setup."
   },
   {
    "at": "demo",
@@ -32,31 +23,24 @@
   },
   {
    "at": "action",
-   "text": "I'm asking for a flight from San Francisco to New York, using one of the catalog components, so, umm, it should render a flight card right in the chat."
+   "text": "I'm asking for a flight card from the catalog."
   },
   {
    "at": "sent",
    "text": "Alright, it's thinking it over."
   },
   {
-   "at": "waiting",
-   "text": "Hmm, still going."
-  },
-  {
    "at": "result",
-   "text": "And, uh, no card, it's just a plain text answer."
-  },
-  {
-   "at": "+",
-   "text": "So, umm, there's no A2UI surface anywhere in the chat. It just says it found a flight, uh, and nothing gets rendered under it, no card, no buttons, nothing. Which is kind of exactly what the page warned about, without a catalog it all stays off."
+   "text": "No card, just a plain text answer."
   },
   {
    "at": "notepad",
-   "text": "So the page says pass your catalog and the chat renders your components. I only got plain text. The config uses a product catalog that's never defined, the catalog snippets have no imports either, and the page itself says without a catalog A2UI stays off."
+   "text": "So the catalog it needs is never given, the other snippets have no imports either, so nothing can render."
   },
   {
    "at": "+",
    "text": "Worth fixing, please have a look."
   }
- ]
+ ],
+ "page": "a2ui"
 }
