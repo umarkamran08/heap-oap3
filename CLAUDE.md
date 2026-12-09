@@ -19,7 +19,7 @@ Docs QA harness for CopilotKit + OpenAI Agents (Python) (angular): https://docs.
 
 ## This repo
 
-- GitHub: `MMMustafakamran/heap-oap3` (branch `main`).
+- GitHub: `umarkamran08/heap-oap3` (branch `main`).
 - Ports (never 3000 / 8000):
   - **4290**: frontend (ng serve)
   - **4291**: ng serve for frontend-headless/ (Headless UI page only)
