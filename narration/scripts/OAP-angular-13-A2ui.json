@@ -55,6 +55,10 @@
    "text": "And, uh, it's not some setup mistake on my end either. The catalog the config points at just isn't on the page, so, umm, there's nothing for the chat to render with, and you'd have to guess what goes in it."
   },
   {
+   "at": "+",
+   "text": "So, uh, what you end up with is just a normal text chat."
+  },
+  {
    "at": "notepad",
    "text": "So the page says pass your catalog and the chat renders your components. I only got plain text. The config uses a product catalog that's never defined, the catalog snippets have no imports either, and the page itself says without a catalog A2UI stays off."
   },
