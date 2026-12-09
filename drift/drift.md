@@ -8,7 +8,7 @@ Review each change (DRIFT.md), update the harness, then `drift.mjs --sync=<docPa
 
 | Page | Recorder ids | Why |
 |---|---|---|
-| [webmcp](https://docs.copilotkit.ai/angular/openai-agents-python/webmcp) | - | HIGH code, structure (+119 / -28) |
+| [webmcp](https://docs.copilotkit.ai/angular/openai-agents-python/webmcp) | - | HIGH code, structure (+113 / -127) |
 
 ### Dead links
 

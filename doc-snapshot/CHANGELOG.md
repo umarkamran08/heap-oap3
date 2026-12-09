@@ -3,6 +3,10 @@
 What the CopilotKit Angular + AG2 docs changed under this repo.
 Only pages that actually moved are recorded — a sync that finds everything unchanged writes nothing here at all.
 
+## 2026-12-09 (webmcp)
+
+- webmcp: HIGH code, structure (+113 / -127)
+
 ## 2026-12-07 (webmcp)
 
 - webmcp: HIGH code, structure (+119 / -28)

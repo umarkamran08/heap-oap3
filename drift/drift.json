@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06T19:38:51.660Z",
+  "checkedAt": "2026-12-09T07:32:53.234Z",
   "root": "angular/openai-agents-python",
   "state": "drift",
   "unknown": [],
@@ -176,8 +176,8 @@
         "structure"
       ],
       "severity": "HIGH",
-      "added": 119,
-      "removed": 28
+      "added": 113,
+      "removed": 127
     }
   ],
   "sidebar": {
@@ -198,7 +198,7 @@
       "docPath": "webmcp",
       "ids": [],
       "reasons": [
-        "HIGH code, structure (+119 / -28)"
+        "HIGH code, structure (+113 / -127)"
       ],
       "labels": [
         "WebMCP"

@@ -313,7 +313,7 @@ export const PAGES = definePages([
     route: 'webmcp',
     ideFile: 'frontend/src/app/features/webmcp/order-search.component.ts',
     startLine: 1,
-    endLine: 37,
+    endLine: 32,
     prompt: 'Search my orders that have shipped.',
   },
   {

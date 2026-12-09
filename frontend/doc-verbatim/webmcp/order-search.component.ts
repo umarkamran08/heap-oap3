@@ -19,11 +19,7 @@ export class OrderSearchComponent {
         const orders = await searchOrders(status);
         return JSON.stringify(orders);
       },
-      webmcp: {
-        annotations: {
-          readOnlyHint: true,
-        },
-      },
+      webmcp: true,
     });
   }
 }

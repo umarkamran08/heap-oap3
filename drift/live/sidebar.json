@@ -52,16 +52,6 @@
    "group": "Basics > Chat"
   },
   {
-   "url": "/angular/openai-agents-python/multimodal-attachments",
-   "name": "Multimodal Attachments",
-   "group": "Basics > Custom Look and Feel"
-  },
-  {
-   "url": "/angular/openai-agents-python/voice",
-   "name": "Voice",
-   "group": "Basics > Custom Look and Feel"
-  },
-  {
    "url": "/angular/openai-agents-python/custom-look-and-feel/css",
    "name": "CSS Customization",
    "group": "Basics > Custom Look and Feel"
@@ -74,6 +64,16 @@
   {
    "url": "/angular/openai-agents-python/custom-look-and-feel/headless-ui",
    "name": "Headless UI",
+   "group": "Basics > Custom Look and Feel"
+  },
+  {
+   "url": "/angular/openai-agents-python/multimodal-attachments",
+   "name": "Multimodal Attachments",
+   "group": "Basics > Custom Look and Feel"
+  },
+  {
+   "url": "/angular/openai-agents-python/voice",
+   "name": "Voice",
    "group": "Basics > Custom Look and Feel"
   },
   {
@@ -102,6 +102,16 @@
    "group": "Generative UI > Declarative"
   },
   {
+   "url": "/angular/openai-agents-python/shared-state",
+   "name": "Shared State",
+   "group": "Interactivity > Shared state"
+  },
+  {
+   "url": "/angular/openai-agents-python/shared-state/agent-readonly",
+   "name": "Agent Read-Only Context",
+   "group": "Interactivity > Shared state"
+  },
+  {
    "url": "/angular/openai-agents-python/generative-ui/mcp-apps",
    "name": "MCP Apps",
    "group": "Generative UI > Open-ended"
@@ -125,16 +135,6 @@
    "url": "/angular/openai-agents-python/human-in-the-loop/headless",
    "name": "Headless Interrupts",
    "group": "Interactivity > Human-in-the-loop"
-  },
-  {
-   "url": "/angular/openai-agents-python/shared-state",
-   "name": "Shared State",
-   "group": "Interactivity > Shared state"
-  },
-  {
-   "url": "/angular/openai-agents-python/shared-state/agent-readonly",
-   "name": "Agent Read-Only Context",
-   "group": "Interactivity > Shared state"
   },
   {
    "url": "/angular/openai-agents-python/inspector",

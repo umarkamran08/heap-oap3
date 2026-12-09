@@ -15,40 +15,40 @@
    "/angular/openai-agents-python/shared-state/streaming"
   ],
   "/angular/openai-agents-python/prebuilt-components": [],
+  "/angular/openai-agents-python/custom-look-and-feel/css": [],
+  "/angular/openai-agents-python/custom-look-and-feel/slots": [],
+  "/angular/openai-agents-python/custom-look-and-feel/headless-ui": [],
   "/angular/openai-agents-python/multimodal-attachments": [],
   "/angular/openai-agents-python/voice": [
    "/angular/openai-agents-python/voice"
   ],
-  "/angular/openai-agents-python/custom-look-and-feel/css": [],
-  "/angular/openai-agents-python/custom-look-and-feel/slots": [],
-  "/angular/openai-agents-python/custom-look-and-feel/headless-ui": [],
   "/angular/openai-agents-python/generative-ui/tool-based": [],
   "/angular/openai-agents-python/generative-ui/tool-rendering": [],
   "/angular/openai-agents-python/prebuilt-components/copilot-threads-drawer": [],
   "/angular/openai-agents-python/headless-threads": [],
   "/angular/openai-agents-python/generative-ui/a2ui": [],
+  "/angular/openai-agents-python/shared-state": [],
+  "/angular/openai-agents-python/shared-state/agent-readonly": [],
   "/angular/openai-agents-python/generative-ui/mcp-apps": [],
   "/angular/openai-agents-python/generative-ui/open-generative-ui": [],
   "/angular/openai-agents-python/human-in-the-loop": [],
   "/angular/openai-agents-python/human-in-the-loop/useInterrupt": [],
   "/angular/openai-agents-python/human-in-the-loop/headless": [],
-  "/angular/openai-agents-python/shared-state": [],
-  "/angular/openai-agents-python/shared-state/agent-readonly": [],
   "/angular/openai-agents-python/inspector": [
    "/angular/openai-agents-python/troubleshooting/event-inspector"
   ],
-  "/angular/openai-agents-python/community-frameworks": [],
+  "/angular/openai-agents-python/build-with-agents": [],
   "/angular/openai-agents-python/auth": [
    "/angular/openai-agents-python/backend/copilot-runtime",
    "/angular/openai-agents-python/backend/runtime-endpoints",
    "/angular/openai-agents-python/runtime-server-adapter"
   ],
-  "/angular/openai-agents-python/generative-ui": [],
+  "/angular/openai-agents-python/community-frameworks": [],
   "/angular/openai-agents-python/vs-code-extension": [
    "/angular/openai-agents-python/troubleshooting/event-inspector"
   ],
-  "/angular/openai-agents-python/build-with-agents": [],
   "/angular/openai-agents-python/telemetry": [],
+  "/angular/openai-agents-python/generative-ui": [],
   "/angular/openai-agents-python/runtime-server-adapter": [
    "/angular/openai-agents-python/intelligence/quickstart"
   ]
