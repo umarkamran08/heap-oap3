@@ -1,0 +1,11 @@
+{
+ "text": "So this snippet loops over the agents, but, uh, they're not defined anywhere on the page.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.129,
+ "file": "b9c02d8be0215fffee78e9a92a10c610.mp3",
+ "clip": "OAP-angular-01-Quickstart",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

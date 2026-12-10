@@ -1,26 +1,20 @@
 {
  "clip": "OAP-angular-01-Quickstart",
  "page": "quickstart",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok, this is the Angular quickstart for OpenAI Agents, and umm, there's a problem with it I want to show you."
+   "text": "I'm on the Angular quickstart for OpenAI Agents, and I wanted to report an issue."
   },
   {
    "at": "evidence",
-   "text": "So the agent server here loops over AGENTS and uses a lifespan, and, umm, neither of those is defined anywhere on the page. There's no actual agent shown at all."
-  },
-  {
-   "at": "evidence#2",
-   "text": "And the runtime step is just this callout. The guide it points to only has a Next.js route, uh, so there's no runtime server you could start for Angular."
-  },
-  {
-   "at": "notepad",
-   "text": "So the page says connect the backend, run the runtime and the Angular app, and the chat works. But the backend's a fragment, the common file has no imports, and Angular never gets a runtime server, so there's nothing here you can actually start."
+   "text": "So this snippet loops over the agents, but, uh, they're not defined anywhere on the page."
   },
   {
    "at": "+",
-   "text": "So, please have someone look at this one."
+   "text": "And there's no runtime server for Angular. Please add the missing code. Thank you."
   }
  ]
 }

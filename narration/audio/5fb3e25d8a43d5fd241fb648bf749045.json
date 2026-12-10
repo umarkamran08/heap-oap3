@@ -1,0 +1,11 @@
+{
+ "text": "It says the requests go through the agent, but, uh, there's no MCP server setup on this page.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.594,
+ "file": "5fb3e25d8a43d5fd241fb648bf749045.mp3",
+ "clip": "OAP-angular-14-McpApps",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

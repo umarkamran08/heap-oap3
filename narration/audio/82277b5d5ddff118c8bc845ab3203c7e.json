@@ -1,0 +1,11 @@
+{
+ "text": "The problem here is, uh, this waits for the agent to pause, and the page has no agent that does that.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 8.316,
+ "file": "82277b5d5ddff118c8bc845ab3203c7e.mp3",
+ "clip": "OAP-angular-19-UseInterrupt",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

@@ -1,26 +1,20 @@
 {
  "clip": "OAP-angular-20-HeadlessInterrupts",
  "page": "headless-interrupts",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, Headless Interrupts for OpenAI Agents, on Angular, and umm, there's an issue here."
+   "text": "Okay, this is the Headless Interrupts page, OpenAI Agents on Angular, and there's an issue here."
   },
   {
    "at": "evidence",
-   "text": "It talks about the backend agent emitting an AG-UI interrupt, but, uh, no backend that emits an interrupt is on the page at all."
-  },
-  {
-   "at": "evidence#2",
-   "text": "And this store asks for a ticketing agent, and, umm, there's no ticketing agent defined or registered anywhere on the page."
-  },
-  {
-   "at": "notepad",
-   "text": "So the page says the store's interrupt controller holds the pending decision when the backend interrupts. The store code's fine on its own, but there's no agent behind it and nothing that ever interrupts."
+   "text": "This snippet needs a ticketing agent, and, uh, the page doesn't have one."
   },
   {
    "at": "+",
-   "text": "Ok, that's the one, thanks."
+   "text": "So please add the agent code. Thank you."
   }
  ]
 }

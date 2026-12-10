@@ -21,7 +21,7 @@ const COMMON = { filePath: 'backend/_common.py', startLine: 1, endLine: 70 };
 
 export const PAGES = definePages([
   {
-    id: 'quickstart', shape: 'doc', findingFlow: 'v2' /* run 2 2026-12-08, AUTORECORDER §2c */, // AUTORECORDER §2b A (owner 2026-12-03)
+    id: 'quickstart', look: 'b', shape: 'doc', findingFlow: 'v2' /* run 2 2026-12-08, AUTORECORDER §2c */, // AUTORECORDER §2b A (owner 2026-12-03)
     name: 'Quickstart (Angular)',
     videoName: 'Quickstart',
     docPath: '',
@@ -215,7 +215,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'mcp-apps', shape: 'doc', findingFlow: 'v2' /* run 2 2026-12-08, AUTORECORDER §2c */, // AUTORECORDER §2b A (owner 2026-12-03)
+    id: 'mcp-apps', look: 'b', shape: 'doc', findingFlow: 'v2' /* run 2 2026-12-08, AUTORECORDER §2c */, // AUTORECORDER §2b A (owner 2026-12-03)
     name: 'MCP Apps',
     videoName: 'McpApps',
     docPath: 'generative-ui/mcp-apps',
@@ -280,7 +280,7 @@ export const PAGES = definePages([
     prompt: 'Use the requestApproval tool to ask me before deleting the staging database. Then quote exactly the JSON result the tool returned.',
   },
   {
-    id: 'use-interrupt', shape: 'doc', findingFlow: 'v2' /* run 2 2026-12-08, AUTORECORDER §2c */, // AUTORECORDER §2b A (owner 2026-12-03)
+    id: 'use-interrupt', look: 'b', shape: 'doc', findingFlow: 'v2' /* run 2 2026-12-08, AUTORECORDER §2c */, // AUTORECORDER §2b A (owner 2026-12-03)
     name: 'Pausing the Agent for Input',
     videoName: 'UseInterrupt',
     docPath: 'human-in-the-loop/useInterrupt',
@@ -292,7 +292,7 @@ export const PAGES = definePages([
     prompt: 'Please ship the v2 release.',
   },
   {
-    id: 'headless-interrupts', shape: 'doc', findingFlow: 'v2' /* run 2 2026-12-08, AUTORECORDER §2c */, // AUTORECORDER §2b A (owner 2026-12-03)
+    id: 'headless-interrupts', look: 'b', shape: 'doc', findingFlow: 'v2' /* run 2 2026-12-08, AUTORECORDER §2c */, // AUTORECORDER §2b A (owner 2026-12-03)
     name: 'Headless Interrupts',
     videoName: 'HeadlessInterrupts',
     docPath: 'human-in-the-loop/headless',
@@ -317,7 +317,7 @@ export const PAGES = definePages([
     prompt: 'Search my orders that have shipped.',
   },
   {
-    id: 'multi-agent-subagents', shape: 'doc', findingFlow: 'v2' /* run 2 2026-12-08, AUTORECORDER §2c */, // AUTORECORDER §2b A (owner 2026-12-03)
+    id: 'multi-agent-subagents', look: 'b', shape: 'doc', findingFlow: 'v2' /* run 2 2026-12-08, AUTORECORDER §2c */, // AUTORECORDER §2b A (owner 2026-12-03)
     name: 'Sub-Agents',
     videoName: 'SubAgents',
     docPath: 'multi-agent/subagents',

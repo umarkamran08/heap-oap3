@@ -129,11 +129,7 @@
     "evidence": [
      {
       "text": "for name, agent in AGENTS.items():",
-      "caption": "AGENTS and lifespan are never defined, no Agent is shown; _common.py has no imports (FINDINGS.md #1)"
-     },
-     {
-      "text": "Expose the selected backend through Copilot Runtime",
-      "caption": "The runtime step is only this (collapsed) callout; the linked guide shows a Next.js route, no Angular server"
+      "caption": "AGENTS and lifespan are never defined; no Angular runtime server either"
      }
     ],
     "note": [
@@ -573,7 +569,7 @@
     "evidence": [
      {
       "text": "MCP resource and tool requests travel through the selected AG-UI agent.",
-      "caption": "No MCP server, no runtime mcpApps config, no agent change shown"
+      "caption": "No MCP server or runtime config on the page"
      }
     ],
     "note": [
@@ -768,12 +764,8 @@
     "level": 1,
     "evidence": [
      {
-      "text": "When the backend agent pauses for input",
-      "caption": "No page shows an OpenAI Agents backend that pauses / emits an interrupt"
-     },
-     {
       "text": "injectInterrupt<ReviewRequest>(\"default\")",
-      "caption": "The default (quickstart) agent never interrupts; no backend that emits this payload is shown (the ReviewRequest type is on the page)"
+      "caption": "No OpenAI Agents backend that pauses is shown"
      }
     ],
     "note": [
@@ -819,12 +811,8 @@
     "level": 1,
     "evidence": [
      {
-      "text": "When the backend agent emits an AG-UI interrupt",
-      "caption": "No backend that emits an interrupt is shown"
-     },
-     {
       "text": "injectAgentStore(\"ticketing\")",
-      "caption": "No \"ticketing\" agent is registered anywhere on the page"
+      "caption": "No ticketing agent is given"
      }
     ],
     "note": [
@@ -899,11 +887,7 @@
     "evidence": [
      {
       "text": "readDelegations(this.agentStore().state())",
-      "caption": "Frontend snippet is a class fragment: readDelegations, subAgentRendererConfig, SubAgentName never defined"
-     },
-     {
-      "text": "The Angular Showcase uses this source:",
-      "caption": "The only full frontend (Code tab) is React/Next.js"
+      "caption": "readDelegations is never defined"
      }
     ],
     "note": [
