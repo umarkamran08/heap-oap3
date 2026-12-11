@@ -75,3 +75,5 @@ backend/.sessions/
 # HARNESS: local Intelligence key file (frontend/.env.intelligence)
 .env.*
 !.env.example
+# local scratch output of the plan check (evidence_check.mjs / versions.mjs); files already tracked stay tracked
+plan-out/

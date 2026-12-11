@@ -1,0 +1,11 @@
+{
+ "text": "So this should mount an endpoint for each of your agents. It, uh, loops over a mapping called agents, but that isn't defined anywhere on the page.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 11.206,
+ "file": "6a95f67034429c3d0d36b2c232608b63.mp3",
+ "clip": "OAP-angular-01-Quickstart",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

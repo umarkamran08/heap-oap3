@@ -10,7 +10,11 @@
   },
   {
    "at": "evidence",
-   "text": "The problem here is, uh, this waits for the agent to pause, and the page has no agent that does that."
+   "text": "So when the agent interrupts the run, your app's supposed to ask the user to approve or reject."
+  },
+  {
+   "at": "evidence#2",
+   "text": "This renders that request. But, uh, the page never gives you an agent that interrupts, so it never shows up."
   },
   {
    "at": "+",

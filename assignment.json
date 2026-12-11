@@ -113,7 +113,7 @@
     {
      "text": "Not Working",
      "clip": "OAP-angular-01-Quickstart",
-     "loom": "https://www.loom.com/share/675f89b869c7417ab65d04a123c5e947",
+     "loom": "https://www.loom.com/share/2860248586b641b0b14b2d98921b877b",
      "narration": "narration/scripts/OAP-angular-01-Quickstart.json",
      "filmed": "2026-12-11"
     }
@@ -129,7 +129,9 @@
     "evidence": [
      {
       "text": "for name, agent in AGENTS.items():",
-      "caption": "AGENTS and lifespan are never defined; no Angular runtime server either"
+      "caption": "AGENTS and lifespan are never defined; no Angular runtime server either",
+      "select": "for name, agent in AGENTS.items():",
+      "quickScroll": true
      }
     ],
     "note": [
@@ -451,9 +453,9 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-12-GenUiToolRendering",
-     "loom": "https://www.loom.com/share/0836936b565248f0ade949655da8c27c",
+     "loom": "https://www.loom.com/share/b3da0c59d0d543bf837cea83b6e53c96",
      "narration": "narration/scripts/OAP-angular-12-GenUiToolRendering.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "review": {
@@ -498,9 +500,9 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-13-A2ui",
-     "loom": "https://www.loom.com/share/2691da8d45cc4547a7a04f1dad4b9190",
+     "loom": "https://www.loom.com/share/c200758e146440a9a45eb3a73eb57e98",
      "narration": "narration/scripts/OAP-angular-13-A2ui.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "review": {
@@ -545,7 +547,7 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-14-McpApps",
-     "loom": "https://www.loom.com/share/0083a256cab24969b1b65c687897d23a",
+     "loom": "https://www.loom.com/share/0d3d5668b5564f8589b25d04170262bf",
      "narration": "narration/scripts/OAP-angular-14-McpApps.json",
      "filmed": "2026-12-11"
     }
@@ -560,8 +562,13 @@
     "level": 1,
     "evidence": [
      {
+      "text": "Add provideMCPApps() from @copilotkit/angular/mcp-apps when an MCP server returns an interactive app resource.",
+      "select": "Add provideMCPApps() from @copilotkit/angular/mcp-apps when an MCP server returns an interactive app resource."
+     },
+     {
       "text": "MCP resource and tool requests travel through the selected AG-UI agent.",
-      "caption": "No MCP server or runtime config on the page"
+      "caption": "No MCP server or runtime config on the page",
+      "select": "MCP resource and tool requests travel through the selected AG-UI agent."
      }
     ],
     "note": [
@@ -592,9 +599,9 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-15-OpenGenerativeUi",
-     "loom": "https://www.loom.com/share/cc1f84f96f434444b3b4c664bdfca1e2",
+     "loom": "https://www.loom.com/share/e771f78f8e7240508e6499eeda37472e",
      "narration": "narration/scripts/OAP-angular-15-OpenGenerativeUi.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "review": {
@@ -638,9 +645,9 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-16-SharedState",
-     "loom": "https://www.loom.com/share/07277bd98ea746c1859573bdff9afe50",
+     "loom": "https://www.loom.com/share/ea9f4d33706f439c9a073d40abb22cab",
      "narration": "narration/scripts/OAP-angular-16-SharedState.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "review": {
@@ -741,7 +748,7 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-19-UseInterrupt",
-     "loom": "https://www.loom.com/share/cdb41a0bde9641598d575eb9e8883ce1",
+     "loom": "https://www.loom.com/share/de1f3960290a4b10944c3e2cf1aaef6a",
      "narration": "narration/scripts/OAP-angular-19-UseInterrupt.json",
      "filmed": "2026-12-11"
     }
@@ -756,8 +763,13 @@
     "level": 1,
     "evidence": [
      {
-      "text": "injectInterrupt<ReviewRequest>(\"default\")",
-      "caption": "No OpenAI Agents backend that pauses is shown"
+      "text": "When the backend agent pauses for input",
+      "select": "When the backend agent pauses for input"
+     },
+     {
+      "text": "{{ request.title ?? \"Review required\" }}",
+      "caption": "No OpenAI Agents backend that pauses is shown",
+      "select": "{{ request.title ?? \"Review required\" }}"
      }
     ],
     "note": [
@@ -788,7 +800,7 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-20-HeadlessInterrupts",
-     "loom": "https://www.loom.com/share/0d3a0dbe6e414df8851a42d8728ccf40",
+     "loom": "https://www.loom.com/share/8c7a383adb1243ff9822070110b3c9b2",
      "narration": "narration/scripts/OAP-angular-20-HeadlessInterrupts.json",
      "filmed": "2026-12-11"
     }
@@ -803,8 +815,13 @@
     "level": 1,
     "evidence": [
      {
+      "text": "When the backend agent emits an AG-UI interrupt, the agent store already holds the pending decision.",
+      "select": "When the backend agent emits an AG-UI interrupt, the agent store already holds the pending decision."
+     },
+     {
       "text": "injectAgentStore(\"ticketing\")",
-      "caption": "No ticketing agent is given"
+      "caption": "No ticketing agent is given",
+      "select": "injectAgentStore(\"ticketing\")"
      }
     ],
     "note": [
@@ -863,7 +880,7 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-22-SubAgents",
-     "loom": "https://www.loom.com/share/664a7631733d4b4c896623a44a528d16",
+     "loom": "https://www.loom.com/share/a6ef021b0414494ca71933a162f80b72",
      "narration": "narration/scripts/OAP-angular-22-SubAgents.json",
      "filmed": "2026-12-11"
     }
@@ -878,8 +895,14 @@
     "level": 1,
     "evidence": [
      {
+      "text": "the frontend renders every new entry live",
+      "select": "the frontend renders every new entry live"
+     },
+     {
       "text": "readDelegations(this.agentStore().state())",
-      "caption": "readDelegations is never defined"
+      "caption": "readDelegations is never defined",
+      "select": "readDelegations(this.agentStore().state())",
+      "quickScroll": true
      }
     ],
     "note": [

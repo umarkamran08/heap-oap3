@@ -10,11 +10,15 @@
   },
   {
    "at": "evidence",
-   "text": "The problem is this snippet, it calls read delegations, and, uh, that isn't defined on the page."
+   "text": "So the supervisor's tool calls update the delegations, and the frontend's supposed to render each one live."
+  },
+  {
+   "at": "evidence#2",
+   "text": "This reads them from the agent state with read delegations, but, uh, that function isn't defined anywhere on the page."
   },
   {
    "at": "+",
-   "text": "So please add the full Angular code. Thank you."
+   "text": "So the list can't render. Please add that code. Thank you."
   }
  ]
 }

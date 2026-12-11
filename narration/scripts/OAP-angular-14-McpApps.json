@@ -10,11 +10,15 @@
   },
   {
    "at": "evidence",
-   "text": "It says the requests go through the agent, but, uh, there's no MCP server setup on this page."
+   "text": "So when an MCP server returns an interactive app, this should render it right in the chat."
+  },
+  {
+   "at": "evidence#2",
+   "text": "It says those requests go through the agent. But, uh, the page never shows where you connect the MCP server, so there's no app to render."
   },
   {
    "at": "+",
-   "text": "So please add the backend part. Thank you."
+   "text": "So please add that backend part. Thank you."
   }
  ]
 }

@@ -1,0 +1,11 @@
+{
+ "text": "This renders that request. But, uh, the page never gives you an agent that interrupts, so it never shows up.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 9.916,
+ "file": "31428da0e08da28895977b7f797c5a6b.mp3",
+ "clip": "OAP-angular-19-UseInterrupt",
+ "at": "evidence#2",
+ "speed": 0.9,
+ "speedVia": "fish"
+}
