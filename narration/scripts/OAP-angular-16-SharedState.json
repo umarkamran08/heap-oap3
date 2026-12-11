@@ -1,70 +1,40 @@
 {
  "clip": "OAP-angular-16-SharedState",
  "page": "shared-state",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok, I'm on the Shared State page for OpenAI Agents and Angular, and something's wrong here."
+   "text": "I'm on the Shared State page, OpenAI Agents on Angular, and I've got an issue with it."
   },
   {
    "at": "evidence",
-   "text": "It says after you click mark high priority, umm, you can ask the agent for the current priority and it'll answer high."
+   "text": "So this snippet sets the priority, and then the agent should know about it."
   },
   {
    "at": "ide",
-   "text": "This is my project, and the Angular side, umm, is copied from the page."
-  },
-  {
-   "at": "+",
-   "text": "Here's the chat component, and then the agent server."
-  },
-  {
-   "at": "added",
-   "text": "The agent server's mostly mine, uh, these imports weren't on any page."
-  },
-  {
-   "at": "added#2",
-   "text": "This lifespan's used but never written, so I added it."
-  },
-  {
-   "at": "added#3",
-   "text": "The agent itself, I had to write that too."
-  },
-  {
-   "at": "added#4",
-   "text": "And how to start it, that's added as well."
+   "text": "Here's my project, with the code from the page in this file,"
   },
   {
    "at": "versions",
-   "text": "And these are the versions I'm running."
+   "text": "and these are the CopilotKit versions I'm on."
   },
   {
    "at": "demo",
-   "text": "Let's run it."
+   "text": "So moving to the demo,"
   },
   {
    "at": "action",
-   "text": "I've set it to high priority, and now I'm asking the agent what the priority is, so, umm, it should say high."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, it's answering."
-  },
-  {
-   "at": "waiting",
-   "text": "Hmm, give it a second."
+   "text": "if I mark it as high priority and ask the agent, it should say high."
   },
   {
    "at": "result",
-   "text": "The panel says high, but, uh, the agent can't tell which priority it is."
-  },
-  {
-   "at": "notepad",
-   "text": "So the page says click mark high priority and the agent answers high. The panel shows high, but the state never reaches the agent, nothing on the backend reads it, and the page only shows the Angular side, no backend step at all."
+   "text": "But as you can see the panel says high, and the agent, uh, can't tell which priority it is."
   },
   {
    "at": "+",
-   "text": "Could someone look into this, please?"
+   "text": "The page has nothing for the backend. So please add that. Thank you."
   }
  ]
 }

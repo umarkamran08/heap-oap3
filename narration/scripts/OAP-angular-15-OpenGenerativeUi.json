@@ -1,58 +1,40 @@
 {
  "clip": "OAP-angular-15-OpenGenerativeUi",
  "page": "open-generative-ui",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "This is the Open Generative UI page, Angular with OpenAI Agents, and umm, it's not working the way it says."
+   "text": "This is the Open Generative UI page, OpenAI Agents on Angular, and I wanted to report an issue."
   },
   {
    "at": "evidence",
-   "text": "It says the generated code runs in a sandboxed iframe, but, umm, the only thing the page actually shows you is the frontend provider."
+   "text": "So this setting should let the agent put its own small UI inside the chat."
   },
   {
    "at": "ide",
-   "text": "So here's my project, the provider config is straight from the page."
-  },
-  {
-   "at": "added",
-   "text": "And this runtime server, umm, no page gives one for Angular, so I wrote it."
+   "text": "This is my project, and this file has the config from the page,"
   },
   {
    "at": "versions",
-   "text": "And these are the versions I'm running."
+   "text": "and these are my CopilotKit versions."
   },
   {
    "at": "demo",
-   "text": "Ok, let's give it a try."
+   "text": "So in the demo,"
   },
   {
    "at": "action",
-   "text": "I'm asking for a little UI right in the chat, three filter buttons, All, Open and Closed, so, umm, it should stream a sandboxed bit of UI in."
-  },
-  {
-   "at": "+",
-   "text": "And clicking one of them should set the dashboard filter."
-  },
-  {
-   "at": "sent",
-   "text": "Alright, this can take a moment."
-  },
-  {
-   "at": "waiting",
-   "text": "Hmm, still working on it."
+   "text": "if I ask it for three filter buttons, it should give me ones that really work."
   },
   {
    "at": "result",
-   "text": "No sandbox ever appears, uh, it just writes the buttons into the message, and they don't do anything."
-  },
-  {
-   "at": "notepad",
-   "text": "So the page says add open generative UI and the agent streams sandboxed UI into the chat. No sandbox ever shows. The page only covers the Angular provider, nothing about turning this on in the runtime."
+   "text": "Uh, but as you can see it only writes the buttons in its message, and they don't do anything."
   },
   {
    "at": "+",
-   "text": "Anyway, this one needs a fix."
+   "text": "The page doesn't show how to turn this on in the runtime. So please add it. Thank you."
   }
  ]
 }

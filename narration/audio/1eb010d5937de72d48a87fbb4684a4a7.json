@@ -1,0 +1,11 @@
+{
+ "text": "if I ask it for a flight to New York, it should show a flight card in the chat.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.942,
+ "file": "1eb010d5937de72d48a87fbb4684a4a7.mp3",
+ "clip": "OAP-angular-13-A2ui",
+ "at": "action",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

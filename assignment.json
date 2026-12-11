@@ -113,9 +113,9 @@
     {
      "text": "Not Working",
      "clip": "OAP-angular-01-Quickstart",
-     "loom": "https://www.loom.com/share/55caa0942ff54544b79c8b9f9839a9ca",
+     "loom": "https://www.loom.com/share/675f89b869c7417ab65d04a123c5e947",
      "narration": "narration/scripts/OAP-angular-01-Quickstart.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "review": {
@@ -468,10 +468,6 @@
      {
       "text": "fetch(`/api/weather?city=${encodeURIComponent(city)}`",
       "caption": "The handler fetches /api/weather; the page never shows or links that endpoint"
-     },
-     {
-      "text": "then the city and the tool result",
-      "caption": "Promised result; the card shows the app index.html instead of weather"
      }
     ],
     "note": [
@@ -519,10 +515,6 @@
      {
       "text": "catalog: productCatalog,",
       "caption": "productCatalog is never defined anywhere on the page"
-     },
-     {
-      "text": "A catalog is required: without one, A2UI stays off even when the runtime",
-      "caption": "So following the page, A2UI stays off"
      }
     ],
     "note": [
@@ -553,9 +545,9 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-14-McpApps",
-     "loom": "https://www.loom.com/share/3843f10ffe344c498f4df5dd1d57e876",
+     "loom": "https://www.loom.com/share/0083a256cab24969b1b65c687897d23a",
      "narration": "narration/scripts/OAP-angular-14-McpApps.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "review": {
@@ -615,7 +607,7 @@
     "level": 1,
     "evidence": [
      {
-      "text": "Generated code runs in a sandboxed iframe without same-origin access.",
+      "text": "sandboxFunctions: [setDashboardFilter],",
       "caption": "Only the frontend provider is shown; no sandboxed UI ever renders"
      }
     ],
@@ -661,8 +653,8 @@
     "level": 1,
     "evidence": [
      {
-      "text": "then ask the agent for the current priority",
-      "caption": "Page promises the agent answers \"high\" after agent.setState; the OpenAI Agents agent never sees the state"
+      "text": "agent.setState({ ...current, priority });",
+      "caption": "The OpenAI Agents agent never sees the state set with agent.setState"
      }
     ],
     "note": [
@@ -749,9 +741,9 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-19-UseInterrupt",
-     "loom": "https://www.loom.com/share/4837d92796c647d39b0faccaa5878be1",
+     "loom": "https://www.loom.com/share/cdb41a0bde9641598d575eb9e8883ce1",
      "narration": "narration/scripts/OAP-angular-19-UseInterrupt.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "review": {
@@ -796,9 +788,9 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-20-HeadlessInterrupts",
-     "loom": "https://www.loom.com/share/47c5a85be3bd4a48987fae7374f444ce",
+     "loom": "https://www.loom.com/share/0d3a0dbe6e414df8851a42d8728ccf40",
      "narration": "narration/scripts/OAP-angular-20-HeadlessInterrupts.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "review": {
@@ -871,9 +863,9 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-22-SubAgents",
-     "loom": "https://www.loom.com/share/6d76eb1a126249e5a646373ffbcc6a4f",
+     "loom": "https://www.loom.com/share/664a7631733d4b4c896623a44a528d16",
      "narration": "narration/scripts/OAP-angular-22-SubAgents.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "review": {

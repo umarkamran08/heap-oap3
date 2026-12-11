@@ -1,70 +1,44 @@
 {
  "clip": "OAP-angular-12-GenUiToolRendering",
  "page": "gen-ui-tool-rendering",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, I'm on the Tool Rendering page, Angular with OpenAI Agents, and there's an issue with it I want to show you."
+   "text": "I'm on the Tool Call Rendering page, OpenAI Agents on Angular, and I'm reporting an issue."
   },
   {
    "at": "evidence",
-   "text": "So the tool handler here fetches from an api weather route, and, umm, the page never gives you that route or says where it's supposed to come from."
-  },
-  {
-   "at": "evidence#2",
-   "text": "But further down it still promises the card shows loading, then the city and the tool result, so you'd expect real weather in there."
+   "text": "So this line calls a weather API that isn't on the page."
   },
   {
    "at": "ide",
-   "text": "Ok, this is my project, and the handler you see here is, umm, copied straight from the doc."
-  },
-  {
-   "at": "+",
-   "text": "And here's the weather card component, also from the page."
+   "text": "This is my project, with the code from the page in this file,"
   },
   {
    "at": "added",
-   "text": "This component around the snippet wasn't on the page, so, umm, I added it myself."
-  },
-  {
-   "at": "+",
-   "text": "It's just the wrapper, uh, so the handler has somewhere to live. Nothing else in it is mine, and, umm, there's still no weather route anywhere in the project."
+   "text": "and I only added the component around it,"
   },
   {
    "at": "versions",
-   "text": "And these are the versions I'm running."
+   "text": "and these are the CopilotKit versions I'm on."
   },
   {
    "at": "demo",
-   "text": "Ok, let's run it."
+   "text": "So moving to the demo,"
   },
   {
    "at": "action",
-   "text": "I'm asking about the weather in Paris right now, so, umm, it should call the tool and show a card with the city and the weather."
-  },
-  {
-   "at": "sent",
-   "text": "It's working on it."
-  },
-  {
-   "at": "waiting",
-   "text": "Hmm, taking a bit."
+   "text": "if I ask it for the weather in Paris, it should show the city and the weather."
   },
   {
    "at": "result",
-   "text": "So a card does show up, but, uh, what's inside it as the tool result isn't weather at all, it's a chunk of the app's own HTML page, because that route just doesn't exist."
+   "text": "Uh, a card shows up, but as you can see there's no weather in it, it's just a piece of HTML."
   },
   {
    "at": "+",
-   "text": "And whatever the agent says after that, umm, there's no actual weather for Paris anywhere on the screen, just the card with that page markup stuck in it."
-  },
-  {
-   "at": "notepad",
-   "text": "So the page says the card shows the city and the tool result. The card renders, but the handler calls an api weather endpoint the page never shows, so it gets the app's own HTML back instead of weather, and you'd have to write your own weather API."
-  },
-  {
-   "at": "+",
-   "text": "Please take a look at this one."
+   "text": "So please add the weather API to the page. Thank you."
   }
  ]
 }

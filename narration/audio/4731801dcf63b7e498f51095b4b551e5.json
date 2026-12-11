@@ -1,0 +1,11 @@
+{
+ "text": "Uh, a card shows up, but as you can see there's no weather in it, it's just a piece of HTML.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.82,
+ "file": "4731801dcf63b7e498f51095b4b551e5.mp3",
+ "clip": "OAP-angular-12-GenUiToolRendering",
+ "at": "result",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

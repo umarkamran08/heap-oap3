@@ -1,0 +1,11 @@
+{
+ "text": "But as you can see the panel says high, and the agent, uh, can't tell which priority it is.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 8.316,
+ "file": "dacf7fa696adbcd21214fbfe2ee68281.mp3",
+ "clip": "OAP-angular-16-SharedState",
+ "at": "result",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

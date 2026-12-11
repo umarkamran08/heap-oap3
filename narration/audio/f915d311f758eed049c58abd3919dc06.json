@@ -1,0 +1,11 @@
+{
+ "text": "So this snippet sets the priority, and then the agent should know about it.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.942,
+ "file": "f915d311f758eed049c58abd3919dc06.mp3",
+ "clip": "OAP-angular-16-SharedState",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

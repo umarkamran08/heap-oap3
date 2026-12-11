@@ -181,7 +181,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'gen-ui-tool-rendering', findingFlow: 'v2' /* run 3 2026-12-08, AUTORECORDER §2c */,
+    id: 'gen-ui-tool-rendering', look: 'b', findingFlow: 'v2' /* run 3 2026-12-08, AUTORECORDER §2c */,
     name: 'Tool Call Rendering',
     videoName: 'GenUiToolRendering',
     docPath: 'generative-ui/tool-rendering',
@@ -189,16 +189,13 @@ export const PAGES = definePages([
     ideFile: 'frontend/src/app/features/gen-ui-tool-rendering/tool-rendering-chat.component.ts',
     startLine: 1,
     endLine: 38,
-    extraTabs: [
-      { filePath: 'frontend/src/app/features/gen-ui-tool-rendering/weather-card.component.ts', startLine: 1, endLine: 28 },
-    ],
     prompt: 'What is the weather in Paris right now?',
     waitAfterPromptMs: 3000,
     // The page promises a weather card with the city and the tool result.
     expectUi: expectUiFor('tool-card', { name: 'weather-card', selector: 'app-weather-card article' }),
   },
   {
-    id: 'a2ui', findingFlow: 'v2' /* run 3 2026-12-08, AUTORECORDER §2c */,
+    id: 'a2ui', look: 'b', findingFlow: 'v2' /* run 3 2026-12-08, AUTORECORDER §2c */,
     name: 'A2UI',
     videoName: 'A2ui',
     docPath: 'generative-ui/a2ui',
@@ -206,11 +203,6 @@ export const PAGES = definePages([
     ideFile: 'frontend/doc-verbatim/a2ui/app.config.ts',
     startLine: 1,
     endLine: 7,
-    extraTabs: [
-      { filePath: 'frontend/doc-verbatim/a2ui/a2ui-definitions.ts', startLine: 1, endLine: 16 },
-      { filePath: 'frontend/doc-verbatim/a2ui/a2ui-catalog.ts', startLine: 1, endLine: 11 },
-      { filePath: 'frontend/src/app/app.config.ts', startLine: 1, endLine: 50 },
-    ],
     prompt: 'Show me a flight from SFO to JFK on United for $320 using one of your catalog components.',
     waitAfterPromptMs: 3000,
   },
@@ -228,7 +220,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'open-generative-ui', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
+    id: 'open-generative-ui', look: 'b', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
     name: 'Open Generative UI',
     videoName: 'OpenGenerativeUi',
     docPath: 'generative-ui/open-generative-ui',
@@ -236,7 +228,6 @@ export const PAGES = definePages([
     ideFile: 'frontend/src/app/features/open-generative-ui/app.config.ts',
     startLine: 1,
     endLine: 35,
-    extraTabs: [RUNTIME],
     prompt: 'Generate a small interactive UI right here in the chat: three buttons All, Open and Closed. Clicking one should set the dashboard filter.',
     waitAfterPromptMs: 3000,
   },
@@ -244,7 +235,7 @@ export const PAGES = definePages([
   // --- group: shared-state, agent-readonly, human-in-the-loop, use-interrupt, headless-interrupts, webmcp,
   //     multi-agent-subagents (keep after open-generative-ui, before auth) ---
   {
-    id: 'shared-state', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
+    id: 'shared-state', look: 'b', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
     name: 'Shared State',
     videoName: 'SharedState',
     docPath: 'shared-state',
@@ -252,7 +243,6 @@ export const PAGES = definePages([
     ideFile: 'frontend/src/app/features/shared-state/workspace.component.ts',
     startLine: 1,
     endLine: 48,
-    extraTabs: [{ filePath: 'frontend/src/app/features/shared-state/shared-state-chat.component.ts', startLine: 1, endLine: 29 }, AGENT],
     prompt: 'What is the priority set to right now?',
   },
   {
