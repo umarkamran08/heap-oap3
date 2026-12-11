@@ -39,6 +39,11 @@ on:
         required: false
         type: boolean
         default: false
+      keep_1x:
+        description: 'Also upload the 1x narrated clips (run-<date>-normal-speed). Default: the finished 1.2x failure videos only'
+        required: false
+        type: boolean
+        default: false
       mode:
         description: 'record = film clips (normal run); probe = headless probe of every page, 1 run (failing pages 2), no clips (owner, 2026-11-18)'
         required: false
@@ -735,12 +740,31 @@ jobs:
           mkdir -p out/run/videos
           [ -d autorecorder/videos ] && cp -r autorecorder/videos/. out/run/videos/ || true
 
-      # The 1.2x and review steps never fail the job: the clips are uploaded without them.
+      # The 1.2x, badge, name and review steps never fail the job: the clips are uploaded without them.
+      # Failure (narrated) clips only, in this order: 1.2x -> Loom badge (its timer runs on the 1.2x clip) -> delivery
+      # name. Working clips stay 1x, no badge, clip id name. Timelines, checks and review stay on the 1x files.
       - name: 1.2x copies of the narrated clips
         if: always()
         continue-on-error: true
         timeout-minutes: 40
         run: python .qa/report/speed.py --run out/run --jobs 2
+
+      - name: Loom badge on the 1.2x failure clips
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 30
+        run: |
+          [ -d out/run/deliver ] || { echo "no 1.2x clips: nothing to badge"; exit 0; }
+          for i in 1 2 3; do python -m pip install -q pillow && break; sleep 10; done
+          python .qa/report/loom_badge.py out/run/deliver
+
+      - name: Delivery names for the finished failure clips (names.json maps them to clip ids)
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 5
+        run: |
+          [ -d out/run/deliver ] || { echo "no 1.2x clips: nothing to name"; exit 0; }
+          python .qa/report/names.py out/run/deliver
 
       - name: Review packets (contact sheets, cards, batches; no LLM)
         if: always()
@@ -808,7 +832,7 @@ jobs:
           overwrite: true
           compression-level: 0   # mp4/webm are already compressed
       - name: Upload run-${{ needs.plan.outputs.date }}-normal-speed
-        if: always()
+        if: always() && inputs.keep_1x   # 1.2x only by default (owner, 2026-12-12)
         uses: actions/upload-artifact@v4
         with:
           name: run-${{ needs.plan.outputs.date }}-normal-speed
