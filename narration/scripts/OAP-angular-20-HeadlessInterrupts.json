@@ -10,11 +10,15 @@
   },
   {
    "at": "evidence",
-   "text": "This snippet needs a ticketing agent, and, uh, the page doesn't have one."
+   "text": "So when the agent interrupts, the store holds that decision, and you can resolve it from any component."
+  },
+  {
+   "at": "evidence#2",
+   "text": "And this needs an agent called ticketing. But, umm, the page doesn't give you one, so there's no interrupt to resolve."
   },
   {
    "at": "+",
-   "text": "So please add the agent code. Thank you."
+   "text": "Please add the code for that agent. Thank you."
   }
  ]
 }

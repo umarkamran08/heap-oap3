@@ -1,0 +1,11 @@
+{
+ "text": "And this needs an agent called ticketing. But, umm, the page doesn't give you one, so there's no interrupt to resolve.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 10.225,
+ "file": "34ba688b214765bb84311b20302f3f70.mp3",
+ "clip": "OAP-angular-20-HeadlessInterrupts",
+ "at": "evidence#2",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

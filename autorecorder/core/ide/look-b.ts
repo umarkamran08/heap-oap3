@@ -12,8 +12,8 @@ import { createHighlighter, type BundledLanguage, type Highlighter, type ThemeRe
  */
 
 export interface IdeLookB {
-  /** The integrated terminal panel at the bottom. */
-  panel: { prompt: string; command: string; lines: string[] };
+  /** The integrated terminal panel at the bottom (absent = closed). */
+  panel?: { prompt: string; command: string; lines: string[] };
   /** Extra open tabs (repo-relative paths of real files), shown in the tab bar, never walked. */
   openTabs: string[];
   /** Extra explorer entries: repo-relative paths (a trailing `/` = a folder, shown collapsed). */
@@ -427,12 +427,13 @@ export function lookBIdeParts(
       return `<div class="tab" ><span class="file-icon">${icon(name)}</span><span>${esc(name)}</span><span class="close-btn" style="visibility:hidden">${ci('ea76', 16)}</span></div>`;
     })
     .join('');
-  const [cmdHead, ...cmdRest] = lb.panel.command.split(' ');
+  const pt = lb.panel ?? { prompt: '', command: '', lines: [] };
+  const [cmdHead, ...cmdRest] = pt.command.split(' ');
   const term =
-    `<span>${esc(lb.panel.prompt)} </span>` +
-    (lb.panel.command ? `<span class="cm">${esc(cmdHead)}</span><span> ${esc(cmdRest.join(' '))}</span>` : '<span class="cur"></span>') +
-    (lb.panel.lines.length ? '\n\n' + lb.panel.lines.map((l) => esc(l)).join('\n') : '');
-  const panel =
+    `<span>${esc(pt.prompt)} </span>` +
+    (pt.command ? `<span class="cm">${esc(cmdHead)}</span><span> ${esc(cmdRest.join(' '))}</span>` : '<span class="cur"></span>') +
+    (pt.lines.length ? '\n\n' + pt.lines.map((l) => esc(l)).join('\n') : '');
+  const panel = !lb.panel ? '' :
     '<div class="ar-panel"><div class="ar-ptabs">' +
     ['Problems', 'Output', 'Debug Console', 'Terminal', 'Ports'].map((t) => `<span class="pt${t === 'Terminal' ? ' on' : ''}">${t}</span>`).join('') +
     `<span class="pr"><span class="sh">${ci('ea85', 14)} powershell</span>${ci('ea60', 16)}${ci('eab4', 16)}${ci('eb56', 16)}${ci('ea81', 16)}${ci('ea7c', 16)}${ci('eab7', 16)}${ci('ea76', 16)}</span></div>` +

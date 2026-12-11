@@ -129,7 +129,9 @@
     "evidence": [
      {
       "text": "for name, agent in AGENTS.items():",
-      "caption": "AGENTS and lifespan are never defined; no Angular runtime server either"
+      "caption": "AGENTS and lifespan are never defined; no Angular runtime server either",
+      "select": "for name, agent in AGENTS.items():",
+      "quickScroll": true
      }
     ],
     "note": [
@@ -560,8 +562,13 @@
     "level": 1,
     "evidence": [
      {
+      "text": "Add provideMCPApps() from @copilotkit/angular/mcp-apps when an MCP server returns an interactive app resource.",
+      "select": "Add provideMCPApps() from @copilotkit/angular/mcp-apps when an MCP server returns an interactive app resource."
+     },
+     {
       "text": "MCP resource and tool requests travel through the selected AG-UI agent.",
-      "caption": "No MCP server or runtime config on the page"
+      "caption": "No MCP server or runtime config on the page",
+      "select": "MCP resource and tool requests travel through the selected AG-UI agent."
      }
     ],
     "note": [
@@ -756,8 +763,13 @@
     "level": 1,
     "evidence": [
      {
-      "text": "injectInterrupt<ReviewRequest>(\"default\")",
-      "caption": "No OpenAI Agents backend that pauses is shown"
+      "text": "When the backend agent pauses for input",
+      "select": "When the backend agent pauses for input"
+     },
+     {
+      "text": "{{ request.title ?? \"Review required\" }}",
+      "caption": "No OpenAI Agents backend that pauses is shown",
+      "select": "{{ request.title ?? \"Review required\" }}"
      }
     ],
     "note": [
@@ -803,8 +815,13 @@
     "level": 1,
     "evidence": [
      {
+      "text": "When the backend agent emits an AG-UI interrupt, the agent store already holds the pending decision.",
+      "select": "When the backend agent emits an AG-UI interrupt, the agent store already holds the pending decision."
+     },
+     {
       "text": "injectAgentStore(\"ticketing\")",
-      "caption": "No ticketing agent is given"
+      "caption": "No ticketing agent is given",
+      "select": "injectAgentStore(\"ticketing\")"
      }
     ],
     "note": [
@@ -878,8 +895,14 @@
     "level": 1,
     "evidence": [
      {
+      "text": "the frontend renders every new entry live",
+      "select": "the frontend renders every new entry live"
+     },
+     {
       "text": "readDelegations(this.agentStore().state())",
-      "caption": "readDelegations is never defined"
+      "caption": "readDelegations is never defined",
+      "select": "readDelegations(this.agentStore().state())",
+      "quickScroll": true
      }
     ],
     "note": [

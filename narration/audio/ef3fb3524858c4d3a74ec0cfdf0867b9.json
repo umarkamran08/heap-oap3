@@ -1,0 +1,11 @@
+{
+ "text": "This reads them from the agent state with read delegations, but, uh, that function isn't defined anywhere on the page.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 8.316,
+ "file": "ef3fb3524858c4d3a74ec0cfdf0867b9.mp3",
+ "clip": "OAP-angular-22-SubAgents",
+ "at": "evidence#2",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

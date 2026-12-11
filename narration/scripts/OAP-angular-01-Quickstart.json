@@ -10,11 +10,11 @@
   },
   {
    "at": "evidence",
-   "text": "So this snippet loops over the agents, but, uh, they're not defined anywhere on the page."
+   "text": "So this should mount an endpoint for each of your agents. It, uh, loops over a mapping called agents, but that isn't defined anywhere on the page."
   },
   {
    "at": "+",
-   "text": "And there's no runtime server for Angular. Please add the missing code. Thank you."
+   "text": "So the backend can't start. Please add the missing code. Thank you."
   }
  ]
 }
