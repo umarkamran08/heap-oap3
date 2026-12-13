@@ -52,6 +52,16 @@
    "group": "Basics > Chat"
   },
   {
+   "url": "/angular/openai-agents-python/multimodal-attachments",
+   "name": "Multimodal Attachments",
+   "group": "Basics > Custom Look and Feel"
+  },
+  {
+   "url": "/angular/openai-agents-python/voice",
+   "name": "Voice",
+   "group": "Basics > Custom Look and Feel"
+  },
+  {
    "url": "/angular/openai-agents-python/custom-look-and-feel/css",
    "name": "CSS Customization",
    "group": "Basics > Custom Look and Feel"
@@ -65,26 +75,6 @@
    "url": "/angular/openai-agents-python/custom-look-and-feel/headless-ui",
    "name": "Headless UI",
    "group": "Basics > Custom Look and Feel"
-  },
-  {
-   "url": "/angular/openai-agents-python/multimodal-attachments",
-   "name": "Multimodal Attachments",
-   "group": "Basics > Custom Look and Feel"
-  },
-  {
-   "url": "/angular/openai-agents-python/voice",
-   "name": "Voice",
-   "group": "Basics > Custom Look and Feel"
-  },
-  {
-   "url": "/angular/openai-agents-python/generative-ui/tool-based",
-   "name": "Components as Tools",
-   "group": "Generative UI > Controlled"
-  },
-  {
-   "url": "/angular/openai-agents-python/generative-ui/tool-rendering",
-   "name": "Tool Call Rendering",
-   "group": "Generative UI > Controlled"
   },
   {
    "url": "/angular/openai-agents-python/prebuilt-components/copilot-threads-drawer",
@@ -102,14 +92,14 @@
    "group": "Generative UI > Declarative"
   },
   {
-   "url": "/angular/openai-agents-python/shared-state",
-   "name": "Shared State",
-   "group": "Interactivity > Shared state"
+   "url": "/angular/openai-agents-python/generative-ui/tool-based",
+   "name": "Components as Tools",
+   "group": "Generative UI > Controlled"
   },
   {
-   "url": "/angular/openai-agents-python/shared-state/agent-readonly",
-   "name": "Agent Read-Only Context",
-   "group": "Interactivity > Shared state"
+   "url": "/angular/openai-agents-python/generative-ui/tool-rendering",
+   "name": "Tool Call Rendering",
+   "group": "Generative UI > Controlled"
   },
   {
    "url": "/angular/openai-agents-python/generative-ui/mcp-apps",
@@ -120,6 +110,16 @@
    "url": "/angular/openai-agents-python/generative-ui/open-generative-ui",
    "name": "Open Generative UI",
    "group": "Generative UI > Open-ended"
+  },
+  {
+   "url": "/angular/openai-agents-python/shared-state",
+   "name": "Shared State",
+   "group": "Interactivity > Shared state"
+  },
+  {
+   "url": "/angular/openai-agents-python/shared-state/agent-readonly",
+   "name": "Agent Read-Only Context",
+   "group": "Interactivity > Shared state"
   },
   {
    "url": "/angular/openai-agents-python/human-in-the-loop",
@@ -135,16 +135,6 @@
    "url": "/angular/openai-agents-python/human-in-the-loop/headless",
    "name": "Headless Interrupts",
    "group": "Interactivity > Human-in-the-loop"
-  },
-  {
-   "url": "/angular/openai-agents-python/inspector",
-   "name": "Inspector",
-   "group": "Backend > Debugging"
-  },
-  {
-   "url": "/angular/openai-agents-python/vs-code-extension",
-   "name": "VS Code Extension",
-   "group": "Backend > Debugging"
   },
   {
    "url": "/angular/openai-agents-python/backend/copilot-runtime",
@@ -195,6 +185,16 @@
    "url": "/angular/openai-agents-python/auth",
    "name": "Authentication",
    "group": "Backend > Runtime"
+  },
+  {
+   "url": "/angular/openai-agents-python/inspector",
+   "name": "Inspector",
+   "group": "Backend > Debugging"
+  },
+  {
+   "url": "/angular/openai-agents-python/vs-code-extension",
+   "name": "VS Code Extension",
+   "group": "Backend > Debugging"
   }
  ]
 }
