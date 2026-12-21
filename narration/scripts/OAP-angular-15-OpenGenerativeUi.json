@@ -10,11 +10,15 @@
   },
   {
    "at": "evidence",
-   "text": "So this setting should let the agent put its own small UI inside the chat."
+   "text": "So this turns it on for the frontend, and then the agent should put its own small UI in the chat."
+  },
+  {
+   "at": "evidence#2",
+   "text": "And this is that setting. But, uh, the page stops there, it never shows how to turn it on in the runtime too."
   },
   {
    "at": "ide",
-   "text": "This is my project, and this file has the config from the page,"
+   "text": "This is my project, and this is the same setting from the page,"
   },
   {
    "at": "versions",
@@ -30,11 +34,11 @@
   },
   {
    "at": "result",
-   "text": "Uh, but as you can see it only writes the buttons in its message, and they don't do anything."
+   "text": "Uh, but it only writes the buttons in its message, and they don't do anything, so it's not really on."
   },
   {
    "at": "+",
-   "text": "The page doesn't show how to turn this on in the runtime. So please add it. Thank you."
+   "text": "So please add the runtime part to this page. Thank you."
   }
  ]
 }

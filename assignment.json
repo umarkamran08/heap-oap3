@@ -614,8 +614,14 @@
     "level": 1,
     "evidence": [
      {
-      "text": "sandboxFunctions: [setDashboardFilter],",
-      "caption": "Only the frontend provider is shown; no sandboxed UI ever renders"
+      "text": "An openGenerativeUI object opts the frontend into the built-in sandboxed renderer.",
+      "select": "An openGenerativeUI object opts the frontend into the built-in sandboxed renderer.",
+      "caption": "Frontend only"
+     },
+     {
+      "text": "openGenerativeUI: {",
+      "select": "openGenerativeUI: {",
+      "caption": "The page never shows how to turn it on in the runtime"
      }
     ],
     "note": [
@@ -661,7 +667,13 @@
     "evidence": [
      {
       "text": "agent.setState({ ...current, priority });",
-      "caption": "The OpenAI Agents agent never sees the state set with agent.setState"
+      "select": "agent.setState({ ...current, priority });",
+      "caption": "The state is set in the browser"
+     },
+     {
+      "text": "It answers \"high\".",
+      "select": "It answers \"high\".",
+      "caption": "The promise; the page has no backend step, the agent never sees the state"
      }
     ],
     "note": [

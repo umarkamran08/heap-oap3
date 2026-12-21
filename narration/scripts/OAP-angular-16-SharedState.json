@@ -10,11 +10,15 @@
   },
   {
    "at": "evidence",
-   "text": "So this snippet sets the priority, and then the agent should know about it."
+   "text": "So this puts the priority in the shared state, from the browser."
+  },
+  {
+   "at": "evidence#2",
+   "text": "And if I ask the agent, it should answer high. But, uh, there's no backend code on this page, so nothing makes the agent read that state."
   },
   {
    "at": "ide",
-   "text": "Here's my project, with the code from the page in this file,"
+   "text": "Here's my project, with that line from the page in this file,"
   },
   {
    "at": "versions",
@@ -30,11 +34,11 @@
   },
   {
    "at": "result",
-   "text": "But as you can see the panel says high, and the agent, uh, can't tell which priority it is."
+   "text": "But the panel says high, and the agent, uh, can't tell which priority it is."
   },
   {
    "at": "+",
-   "text": "The page has nothing for the backend. So please add that. Thank you."
+   "text": "So please add the backend step for OpenAI Agents. Thank you."
   }
  ]
 }

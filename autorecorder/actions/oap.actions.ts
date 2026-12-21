@@ -19,7 +19,7 @@ import { mark } from '../core/timeline';
 import { voiceGate } from '../core/voice';
 import { beforeNotepad } from '../core/finding-flow';
 import { registerDocEvidence } from '../core/doc-evidence';
-import { attachImage } from './attach-image';
+import { attachImage } from '../core/attach-file';
 import { glideClick, glideTo } from '../core/glide-click';
 import { loadFindings } from '../core/findings';
 import { closeNotepad, openNotepad, typeInNotepad } from '../core/overlays/notepad';
