@@ -1,6 +1,6 @@
 ## Doc drift
 
-**Clean.** 24 pages under /angular/openai-agents-python: 24 same, 0 changed, 0 gone, 0 moved, 0 unreadable, 0 without a snapshot.
+**Clean.** 24 pages under /angular/openai-agents-python: 24 same, 0 changed, 0 gone, 0 moved, 0 unreadable, 0 without a snapshot, 0 without a .md export.
 
 ### Dead links
 
