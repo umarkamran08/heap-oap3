@@ -470,6 +470,11 @@
      {
       "text": "fetch(`/api/weather?city=${encodeURIComponent(city)}`",
       "caption": "The handler fetches /api/weather; the page never shows or links that endpoint"
+     },
+     {
+      "text": "then the city and the tool result.",
+      "select": "then the city and the tool result.",
+      "caption": "The promise; without that endpoint there is no weather to show"
      }
     ],
     "note": [
@@ -517,6 +522,11 @@
      {
       "text": "catalog: productCatalog,",
       "caption": "productCatalog is never defined anywhere on the page"
+     },
+     {
+      "text": "A catalog is required: without one, A2UI stays off",
+      "select": "A catalog is required: without one, A2UI stays off",
+      "caption": "What happens without the catalog"
      }
     ],
     "note": [

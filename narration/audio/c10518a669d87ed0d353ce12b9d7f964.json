@@ -1,0 +1,11 @@
+{
+ "text": "So the chat should show components from your own catalog, and this line passes in a product catalog. But, uh, the page never shows us that catalog.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 12.083,
+ "file": "c10518a669d87ed0d353ce12b9d7f964.mp3",
+ "clip": "OAP-angular-13-A2ui",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

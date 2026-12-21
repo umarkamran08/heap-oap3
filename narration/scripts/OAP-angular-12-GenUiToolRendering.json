@@ -10,31 +10,11 @@
   },
   {
    "at": "evidence",
-   "text": "So this line calls a weather API that isn't on the page."
+   "text": "So this tool gets the weather from an API in your own app. But, uh, that API isn't anywhere on this page."
   },
   {
-   "at": "ide",
-   "text": "This is my project, with the code from the page in this file,"
-  },
-  {
-   "at": "added",
-   "text": "and I only added the component around it,"
-  },
-  {
-   "at": "versions",
-   "text": "and these are the CopilotKit versions I'm on."
-  },
-  {
-   "at": "demo",
-   "text": "So moving to the demo,"
-  },
-  {
-   "at": "action",
-   "text": "if I ask it for the weather in Paris, it should show the city and the weather."
-  },
-  {
-   "at": "result",
-   "text": "Uh, a card shows up, but as you can see there's no weather in it, it's just a piece of HTML."
+   "at": "evidence#2",
+   "text": "And here it says the card shows the city, and then the result. But without that API, there's no weather to put in it."
   },
   {
    "at": "+",

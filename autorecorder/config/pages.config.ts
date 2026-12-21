@@ -181,7 +181,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'gen-ui-tool-rendering', look: 'b', findingFlow: 'v2' /* run 3 2026-12-08, AUTORECORDER §2c */,
+    id: 'gen-ui-tool-rendering', look: 'b', shape: 'doc', findingFlow: 'v2' /* run 3 2026-12-08, AUTORECORDER §2c */, // AUTORECORDER §2b A (owner 2026-12-21)
     name: 'Tool Call Rendering',
     videoName: 'GenUiToolRendering',
     docPath: 'generative-ui/tool-rendering',
@@ -195,7 +195,7 @@ export const PAGES = definePages([
     expectUi: expectUiFor('tool-card', { name: 'weather-card', selector: 'app-weather-card article' }),
   },
   {
-    id: 'a2ui', look: 'b', findingFlow: 'v2' /* run 3 2026-12-08, AUTORECORDER §2c */,
+    id: 'a2ui', look: 'b', shape: 'doc', findingFlow: 'v2' /* run 3 2026-12-08, AUTORECORDER §2c */, // AUTORECORDER §2b A (owner 2026-12-21)
     name: 'A2UI',
     videoName: 'A2ui',
     docPath: 'generative-ui/a2ui',
@@ -220,7 +220,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'open-generative-ui', look: 'b', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
+    id: 'open-generative-ui', look: 'b', shape: 'doc', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */, // AUTORECORDER §2b A (owner 2026-12-21)
     name: 'Open Generative UI',
     videoName: 'OpenGenerativeUi',
     docPath: 'generative-ui/open-generative-ui',
@@ -235,7 +235,7 @@ export const PAGES = definePages([
   // --- group: shared-state, agent-readonly, human-in-the-loop, use-interrupt, headless-interrupts, webmcp,
   //     multi-agent-subagents (keep after open-generative-ui, before auth) ---
   {
-    id: 'shared-state', look: 'b', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
+    id: 'shared-state', look: 'b', shape: 'doc', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */, // AUTORECORDER §2b A (owner 2026-12-21)
     name: 'Shared State',
     videoName: 'SharedState',
     docPath: 'shared-state',

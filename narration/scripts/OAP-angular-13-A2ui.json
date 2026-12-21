@@ -10,31 +10,15 @@
   },
   {
    "at": "evidence",
-   "text": "This line needs a product catalog, and, uh, the page never shows us one."
+   "text": "So the chat should show components from your own catalog, and this line passes in a product catalog. But, uh, the page never shows us that catalog."
   },
   {
-   "at": "ide",
-   "text": "So here's my project, and this file has the code from the page,"
-  },
-  {
-   "at": "versions",
-   "text": "and here are the CopilotKit versions I'm on."
-  },
-  {
-   "at": "demo",
-   "text": "So moving to the demo,"
-  },
-  {
-   "at": "action",
-   "text": "if I ask it for a flight to New York, it should show a flight card in the chat."
-  },
-  {
-   "at": "result",
-   "text": "But as you can see there's no card, it's only a text reply."
+   "at": "evidence#2",
+   "text": "And right here it says that without one, A2UI stays off. So if you just follow this page, no component shows up."
   },
   {
    "at": "+",
-   "text": "Without that catalog A2UI just stays off. So please add it to the page. Thank you."
+   "text": "So please add that product catalog to the page. Thank you."
   }
  ]
 }

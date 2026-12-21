@@ -1,0 +1,11 @@
+{
+ "text": "So the agent can't tell which priority it is. Please add the backend step for OpenAI Agents. Thank you.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 8.161,
+ "file": "e4e4804ed200446e8ab0c713e429ed90.mp3",
+ "clip": "OAP-angular-16-SharedState",
+ "at": "+",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

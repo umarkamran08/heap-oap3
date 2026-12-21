@@ -17,28 +17,8 @@
    "text": "And this is that setting. But, uh, the page stops there, it never shows how to turn it on in the runtime too."
   },
   {
-   "at": "ide",
-   "text": "This is my project, and this is the same setting from the page,"
-  },
-  {
-   "at": "versions",
-   "text": "and these are my CopilotKit versions."
-  },
-  {
-   "at": "demo",
-   "text": "So in the demo,"
-  },
-  {
-   "at": "action",
-   "text": "if I ask it for three filter buttons, it should give me ones that really work."
-  },
-  {
-   "at": "result",
-   "text": "Uh, but it only writes the buttons in its message, and they don't do anything, so it's not really on."
-  },
-  {
    "at": "+",
-   "text": "So please add the runtime part to this page. Thank you."
+   "text": "So that UI never shows up in the chat. Please add the runtime part to this page. Thank you."
   }
  ]
 }

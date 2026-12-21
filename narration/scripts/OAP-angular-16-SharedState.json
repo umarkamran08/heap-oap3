@@ -17,28 +17,8 @@
    "text": "And if I ask the agent, it should answer high. But, uh, there's no backend code on this page, so nothing makes the agent read that state."
   },
   {
-   "at": "ide",
-   "text": "Here's my project, with that line from the page in this file,"
-  },
-  {
-   "at": "versions",
-   "text": "and these are the CopilotKit versions I'm on."
-  },
-  {
-   "at": "demo",
-   "text": "So moving to the demo,"
-  },
-  {
-   "at": "action",
-   "text": "if I mark it as high priority and ask the agent, it should say high."
-  },
-  {
-   "at": "result",
-   "text": "But the panel says high, and the agent, uh, can't tell which priority it is."
-  },
-  {
    "at": "+",
-   "text": "So please add the backend step for OpenAI Agents. Thank you."
+   "text": "So the agent can't tell which priority it is. Please add the backend step for OpenAI Agents. Thank you."
   }
  ]
 }
