@@ -5,11 +5,11 @@
  "docBase": "https://docs.copilotkit.ai/angular/openai-agents-python/",
  "versions": {
   "@copilotkit/angular": "0.7.0",
-  "@copilotkit/runtime": "1.93.0",
-  "@copilotkit/core": "1.93.0",
-  "@ag-ui/client": "1.0.5",
-  "@angular/core": "22.3.3",
-  "openai-agents": "0.27.0",
+  "@copilotkit/runtime": "1.93.1",
+  "@copilotkit/core": "1.93.1",
+  "@ag-ui/client": "1.0.6",
+  "@angular/core": "22.3.4",
+  "openai-agents": "0.28.0",
   "ag-ui-openai-agents": "0.2.0"
  },
  "testedContext": {
@@ -113,9 +113,9 @@
     {
      "text": "Not Working",
      "clip": "OAP-angular-01-Quickstart",
-     "loom": "https://www.loom.com/share/98abc770b43749cbad36f32f9f75e82b",
+     "loom": "https://www.loom.com/share/1c99a206a26c4fe3a1835040ff9226f4",
      "narration": "narration/scripts/OAP-angular-01-Quickstart.json",
-     "filmed": "2026-12-18"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -161,9 +161,9 @@
     {
      "text": "Prebuilt Components - Angular",
      "clip": "OAP-angular-02-PrebuiltComponents",
-     "loom": "https://www.loom.com/share/9797fb934a4949d58b315877602ce298",
+     "loom": "https://www.loom.com/share/5f1cb0fba42544ba80bf27b771e07c3d",
      "narration": null,
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -189,9 +189,9 @@
     {
      "text": "Multimodal Attachments - Angular",
      "clip": "OAP-angular-03-MultimodalAttachments",
-     "loom": "https://www.loom.com/share/86916bc88fee41d7adc30c3b3b62dec7",
+     "loom": "https://www.loom.com/share/e666247171ee4727b0660aa409423585",
      "narration": null,
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -219,9 +219,9 @@
     {
      "text": "Voice - Angular",
      "clip": "OAP-angular-04-Voice",
-     "loom": "https://www.loom.com/share/dc1c8affeb844427bd786c2858485aac",
+     "loom": "https://www.loom.com/share/9965c3c0997b4f8395cc551ce355d411",
      "narration": null,
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -247,9 +247,9 @@
     {
      "text": "CSS Customization - Angular",
      "clip": "OAP-angular-05-ClfCss",
-     "loom": "https://www.loom.com/share/c420388b23da4a44a70d84bf3486b80c",
+     "loom": "https://www.loom.com/share/b6798dc64701441f964429e7db495b6e",
      "narration": null,
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -275,9 +275,9 @@
     {
      "text": "Slots (Subcomponents) - Angular",
      "clip": "OAP-angular-06-ClfSlots",
-     "loom": "https://www.loom.com/share/1526c2f7d9604cb5913ac5006946c435",
+     "loom": "https://www.loom.com/share/9635699bab9a4898b4c4d3041b0c7737",
      "narration": null,
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -305,9 +305,9 @@
     {
      "text": "Headless UI",
      "clip": "OAP-angular-07-ClfHeadlessUi",
-     "loom": "https://www.loom.com/share/7d4ee37e467c48f2ac0e80fa7f88cb26",
+     "loom": "https://www.loom.com/share/4e50b7620f944a16ae94e4b1f6d1203a",
      "narration": null,
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -335,9 +335,9 @@
     {
      "text": "Threads Drawer - Angular",
      "clip": "OAP-angular-08-ThreadsDrawer",
-     "loom": "https://www.loom.com/share/a25f5fdfacce40b2873ce5b45725ac61",
+     "loom": "https://www.loom.com/share/436a96c0f2844f129ef6b91d532e1d15",
      "narration": null,
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -365,9 +365,9 @@
     {
      "text": "Headless Threads - JS",
      "clip": "OAP-angular-09-HeadlessThreads",
-     "loom": "https://www.loom.com/share/901370ca67b74132ae258c515d74e5eb",
+     "loom": "https://www.loom.com/share/88860bbc271d47f58b4a93960c13c7dc",
      "narration": null,
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -393,9 +393,9 @@
     {
      "text": "Frontend Tools - Angular",
      "clip": "OAP-angular-10-FrontendTools",
-     "loom": "https://www.loom.com/share/134c6d9a37e540fc8dc5fb8265b7343b",
+     "loom": "https://www.loom.com/share/0d908fde84b248bb8110bfacbc564e4c",
      "narration": null,
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -453,9 +453,9 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-12-GenUiToolRendering",
-     "loom": "https://www.loom.com/share/259919f888df4562892dc6535136be4b",
+     "loom": "https://www.loom.com/share/84f77d99d3ab4431b5fd28f6b09a2788",
      "narration": "narration/scripts/OAP-angular-12-GenUiToolRendering.json",
-     "filmed": "2026-12-18"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -500,9 +500,9 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-13-A2ui",
-     "loom": "https://www.loom.com/share/7b4921433c8340a1bd69a5868cb38f72",
+     "loom": "https://www.loom.com/share/650b89da1dfa41e5a47297553aba54d8",
      "narration": "narration/scripts/OAP-angular-13-A2ui.json",
-     "filmed": "2026-12-18"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -547,9 +547,9 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-14-McpApps",
-     "loom": "https://www.loom.com/share/6e214efccc9e4a0e9e55c089322ea888",
+     "loom": "https://www.loom.com/share/03464ff4a4d149889a8ae35d36c7c08f",
      "narration": "narration/scripts/OAP-angular-14-McpApps.json",
-     "filmed": "2026-12-18"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -599,9 +599,9 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-15-OpenGenerativeUi",
-     "loom": "https://www.loom.com/share/cf76d2da9ad1441b8ea62124aba41643",
+     "loom": "https://www.loom.com/share/858ecd4c8eef4357bcb376f949e3d7f8",
      "narration": "narration/scripts/OAP-angular-15-OpenGenerativeUi.json",
-     "filmed": "2026-12-18"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -645,9 +645,9 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-16-SharedState",
-     "loom": "https://www.loom.com/share/71b99d7acece41ec8e03d852c004709d",
+     "loom": "https://www.loom.com/share/a67b643a3ec04f1aacb734e2a27cd582",
      "narration": "narration/scripts/OAP-angular-16-SharedState.json",
-     "filmed": "2026-12-18"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -688,9 +688,9 @@
     {
      "text": "Agent Read-Only Context - JS",
      "clip": "OAP-angular-17-AgentReadonly",
-     "loom": "https://www.loom.com/share/d390e53216ba48a08080950e9d6cdaa0",
+     "loom": "https://www.loom.com/share/5702fcd4e43144a9a150a819c7940e66",
      "narration": null,
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -716,9 +716,9 @@
     {
      "text": "HITL Overview - Angular",
      "clip": "OAP-angular-18-HitlOverview",
-     "loom": "https://www.loom.com/share/1d7292aba99549ea9bc8fdfda23110ac",
+     "loom": "https://www.loom.com/share/c9d763bfbd58453f938f2036d1e86700",
      "narration": null,
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -748,9 +748,9 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-19-UseInterrupt",
-     "loom": "https://www.loom.com/share/fd178a1f0e324a31b275829bd71a72d4",
+     "loom": "https://www.loom.com/share/5d203f851dd34bf9812cbee7aa02a070",
      "narration": "narration/scripts/OAP-angular-19-UseInterrupt.json",
-     "filmed": "2026-12-18"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -800,9 +800,9 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-20-HeadlessInterrupts",
-     "loom": "https://www.loom.com/share/58cbb7c74f914a7692c4d452a8d0b5af",
+     "loom": "https://www.loom.com/share/2e8a43baecb145539c8caf54db943438",
      "narration": "narration/scripts/OAP-angular-20-HeadlessInterrupts.json",
-     "filmed": "2026-12-18"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -848,9 +848,9 @@
     {
      "text": "WebMCP - Angular",
      "clip": "OAP-angular-21-WebMcp",
-     "loom": "https://www.loom.com/share/f44a46b2902b4e4fabede8bf1745b714",
+     "loom": "https://www.loom.com/share/ab76e50d5b5947cfa2dd4bd96c364d8e",
      "narration": null,
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -880,9 +880,9 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-22-SubAgents",
-     "loom": "https://www.loom.com/share/a9dd1a02a0d64d97a2e81620bfebd41a",
+     "loom": "https://www.loom.com/share/f5bf29226e334e2593aacfce19994379",
      "narration": "narration/scripts/OAP-angular-22-SubAgents.json",
-     "filmed": "2026-12-18"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
