@@ -241,7 +241,9 @@
    "reachable": "sidebar",
    "status": "✅",
    "findings": [],
-   "notes": [],
+   "notes": [
+    "Note: the CSS colours the whole message row blue, the user bubble itself stays grey."
+   ],
    "block": null,
    "links": [
     {

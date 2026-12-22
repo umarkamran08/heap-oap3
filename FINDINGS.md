@@ -68,6 +68,7 @@ Stack: `@copilotkit/angular` 0.7.0, `@copilotkit/runtime` 1.93.1 (`@copilotkit/c
 - Voice (was #2): the "Voice backend setup" link opens the generic /voice page, whose backend is a Next.js route only; `@copilotkit/voice` has no install step, and its `openai` 5 peer-requires zod 3 (ERESOLVE next to zod 4, needs `--legacy-peer-deps`).
 - Threads Drawer (was #3): works (lists threads) on an Intelligence runtime, which the page never mentions; the sample template has no layout, so the chat renders below the drawer.
 - Quickstart: `HttpAgent` comes from `@ag-ui/client`, which the install step never adds.
+- CSS Customization: `.support-chat .copilotKitUserMessage` colours the whole message row blue; the user bubble inside it keeps its grey background.
 - Prebuilt Components: the page's `AppComponent` mounts `copilot-popup` and `copilot-sidebar` together; both launchers sit on the same spot, so "Click the popup launcher button" opens the sidebar.
 - Prebuilt Components, Headless Threads: `agentId="support"` is used without saying it must be registered in the runtime.
 - Frontend Tools: no imports; `BackgroundToolArgs` and `resolveGradient` are never defined.
