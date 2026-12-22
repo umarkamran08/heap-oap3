@@ -1,0 +1,24 @@
+{
+ "clip": "OAP-angular-12-GenUiToolRendering",
+ "page": "gen-ui-tool-rendering",
+ "mix": "b",
+ "speed": 0.9,
+ "segments": [
+  {
+   "at": "doc",
+   "text": "I'm on the Tool Call Rendering page, OpenAI Agents on Angular, and I'm reporting an issue."
+  },
+  {
+   "at": "evidence",
+   "text": "So this tool gets the weather from an API in your own app. But, uh, that API isn't anywhere on this page."
+  },
+  {
+   "at": "evidence#2",
+   "text": "And here it says the card shows the city, and then the result. But without that API, there's no weather to put in it."
+  },
+  {
+   "at": "+",
+   "text": "So please add the weather API to the page. Thank you."
+  }
+ ]
+}
