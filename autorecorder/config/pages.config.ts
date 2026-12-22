@@ -181,7 +181,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'gen-ui-tool-rendering', look: 'b', shape: 'doc', findingFlow: 'v2' /* run 3 2026-12-08, AUTORECORDER §2c */, // AUTORECORDER §2b A (owner 2026-12-21)
+    id: 'gen-ui-tool-rendering',
     name: 'Tool Call Rendering',
     videoName: 'GenUiToolRendering',
     docPath: 'generative-ui/tool-rendering',
@@ -192,7 +192,7 @@ export const PAGES = definePages([
     prompt: 'What is the weather in Paris right now?',
     waitAfterPromptMs: 3000,
     // The page promises a weather card with the city and the tool result.
-    expectUi: expectUiFor('tool-card', { name: 'weather-card', selector: 'app-weather-card article' }),
+    expectUi: [{ name: 'weather-card', selector: 'app-weather-card article' }],
   },
   {
     id: 'a2ui', look: 'b', shape: 'doc', findingFlow: 'v2' /* run 3 2026-12-08, AUTORECORDER §2c */, // AUTORECORDER §2b A (owner 2026-12-21)

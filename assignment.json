@@ -441,21 +441,17 @@
    "child": true,
    "docPath": "generative-ui/tool-rendering",
    "reachable": "sidebar",
-   "status": "❌",
-   "findings": [
-    5
-   ],
+   "status": "✅",
+   "findings": [],
    "notes": [
-    "Issue: tool fetches /api/weather, never provided; the card shows index.html, no weather."
+    "Note: /api/weather is never provided, so the card shows the app's index.html."
    ],
    "block": null,
    "links": [
     {
-     "text": "Issue",
+     "text": "Tool Call Rendering - JS",
      "clip": "OAP-angular-12-GenUiToolRendering",
-     "loom": "https://www.loom.com/share/84f77d99d3ab4431b5fd28f6b09a2788",
-     "narration": "narration/scripts/OAP-angular-12-GenUiToolRendering.json",
-     "filmed": "2026-12-21"
+     "loom": null
     }
    ],
    "review": {
@@ -463,27 +459,7 @@
     "approvedAt": null,
     "by": null
    },
-   "probe": "CI run 44708218250",
-   "finding": {
-    "level": 1,
-    "evidence": [
-     {
-      "text": "fetch(`/api/weather?city=${encodeURIComponent(city)}`",
-      "caption": "The handler fetches /api/weather; the page never shows or links that endpoint"
-     },
-     {
-      "text": "then the city and the tool result.",
-      "select": "then the city and the tool result.",
-      "caption": "The promise; without that endpoint there is no weather to show"
-     }
-    ],
-    "note": [
-     "page says ask for weather in paris and the card shows loading then the city and the tool result",
-     "card does render but the result line is a whole html page,the angular index.html",
-     "handler fetches /api/weather?city= but the page never gives that endpoint or says where it comes from",
-     "so the tool never returns weather, u have to write your own weather api to make it work"
-    ]
-   }
+   "probe": "CI run 44708218250"
   },
   {
    "id": "a2ui",

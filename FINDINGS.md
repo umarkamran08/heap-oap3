@@ -10,11 +10,6 @@ Stack: `@copilotkit/angular` 0.7.0, `@copilotkit/runtime` 1.93.1 (`@copilotkit/c
 - **Result:** the backend as published fails at import (`NameError`); no working Angular app can be built from the page without writing the agent, registry, lifespan and runtime yourself.
 - **Confirmed by harness:** a HARNESS `Agent` wrapped in `OpenAIAgentsAgent` as `default`, `AGENTS`, `lifespan` (the doc's `configure_sdk`/`close_client`), the missing imports/constants in `backend/_common.py`, and `frontend/server.ts` (`CopilotRuntime` + `createCopilotNodeListener` + `HttpAgent` to `http://localhost:8291/default`) make the chat answer (probe 2026-11-20: "Yes, I'm connected! Here's a quick fun fact about kites…").
 
-### [Tool Call Rendering](https://docs.copilotkit.ai/angular/openai-agents-python/generative-ui/tool-rendering)
-**#5 The weather tool fetches an endpoint the page never provides.**
-- **Doc:** ``fetch(`/api/weather?city=${encodeURIComponent(city)}`)`` and "The weather card shows \"Loading weather for Paris\", then the city and the tool result."
-- **Result:** the card shows the city, but the tool result is the Angular app's own `index.html` (`<!doctype html> <html lang="en">…`), and the agent says "I couldn't retrieve the current weather for Paris". No `/api/weather` route is shown or linked.
-
 ### [A2UI](https://docs.copilotkit.ai/angular/openai-agents-python/generative-ui/a2ui)
 **#6 The catalog the page requires is never defined.**
 - **Doc:** "A catalog is required: without one, A2UI stays off even when the runtime enables it", then `catalog: productCatalog,`; the catalog snippets also use `dynamicString`, `AcmeBadge`, `PanelComponent` with no imports.
@@ -64,6 +59,7 @@ Stack: `@copilotkit/angular` 0.7.0, `@copilotkit/runtime` 1.93.1 (`@copilotkit/c
 
 ## Minor notes
 
+- Tool Call Rendering (was #5): the handler fetches `/api/weather`, which the page never provides; the card renders with the city, its result line is the app's `index.html` (✅ + note, owner 2026-12-22).
 - Voice (was #2): the "Voice backend setup" link opens the generic /voice page, whose backend is a Next.js route only; `@copilotkit/voice` has no install step, and its `openai` 5 peer-requires zod 3 (ERESOLVE next to zod 4, needs `--legacy-peer-deps`).
 - Threads Drawer (was #3): works (lists threads) on an Intelligence runtime, which the page never mentions; the sample template has no layout, so the chat renders below the drawer.
 - Quickstart: `HttpAgent` comes from `@ag-ui/client`, which the install step never adds.

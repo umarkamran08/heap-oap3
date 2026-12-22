@@ -1,9 +1,0 @@
-{
- "text": "I'm asking about the weather in Paris.",
- "model": "s2.1-pro-free",
- "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
- "duration": 3.065,
- "file": "53ba3f7849c270577ef14a3d70bb1634.mp3",
- "clip": "OAP-angular-12-GenUiToolRendering",
- "at": "action"
-}

@@ -1,9 +1,0 @@
-{
- "text": "The card shows up, but uh, the result is just a chunk of the app's HTML, no weather.",
- "model": "s2.1-pro-free",
- "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
- "duration": 6.641,
- "file": "0c31a849fc8150d340c786df66fa81ec.mp3",
- "clip": "OAP-angular-12-GenUiToolRendering",
- "at": "result"
-}

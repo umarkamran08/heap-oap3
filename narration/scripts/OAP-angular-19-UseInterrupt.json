@@ -10,7 +10,7 @@
   },
   {
    "at": "evidence",
-   "text": "So when the agent interrupts the run, your app's supposed to ask the user to approve or reject."
+   "text": "So when the agent pauses the run, your app's supposed to show its choices, and a cancel button."
   },
   {
    "at": "evidence#2",
