@@ -317,6 +317,10 @@ export const runOpenGenUiAction: PageActionHandler = async (page, config, _root,
 };
 
 
+/** Text of the popup's last reply, '' while there is none (never waits for one). */
+const popupLastReply = async (page: Page) =>
+  ((await page.locator('copilot-popup copilot-chat-assistant-message').allInnerTexts().catch(() => [] as string[])).at(-1) ?? '').trim();
+
 export const runPrebuiltAction: PageActionHandler = async (page, config, _root, ctx) => {
   const inline = 'app-support-chat';
   const msgCount = await sendPrompt(page, config.prompt, { timeoutMs: 15000, inputSelector: `${inline} textarea` });
@@ -331,24 +335,49 @@ export const runPrebuiltAction: PageActionHandler = async (page, config, _root, 
   }
   await glideClick(page, launcher).catch(async () => launcher.click({ force: true }));
   await sleep(1500);
-  const open = await page.locator('copilot-popup [role="dialog"]').first().isVisible().catch(() => false);
-  const sidebarOpen = await page.getByText('Workspace assistant').first().isVisible().catch(() => false);
-  if (!open) {
-    mark('error', sidebarOpen ? 'the sidebar opened instead of the popup' : 'popup did not open');
+  const popup = page.locator('copilot-popup [role="dialog"]').first();
+  const sidebarClose = page.locator('copilot-sidebar header button[aria-label="Close Copilot sidebar"]').first();
+  if (!(await popup.isVisible().catch(() => false)) && (await sidebarClose.isVisible().catch(() => false))) {
+    // Both launchers sit on the same spot and the sidebar's is on top, so no mouse click reaches the
+    // popup's (doc-caused, FINDINGS.md minor notes). The clip keeps that on screen, then opens the
+    // popup the one way a reader still can: the keyboard (Shift+Tab to its launcher, Enter).
+    mark('error', 'the sidebar opened instead of the popup');
+    ctx.warn('Clicking the popup launcher opened the sidebar, not the popup: both launchers sit on the same bottom-right spot. The popup was then opened with the keyboard.');
     await sleep(2000);
-    // Level-3 minor note (FINDINGS.md minor notes): ✅ page, no finding tail.
-    ctx.warn(sidebarOpen ? 'Clicking the popup launcher opened the sidebar, not the popup: both launchers sit on the same bottom-right spot.' : 'Clicking the popup launcher did not open the popup.');
+    await glideClick(page, sidebarClose);
+    await sleep(1200); // closing puts the focus on the sidebar's launcher; the popup's is the one before it
+    await page.keyboard.press('Shift+Tab');
+    await sleep(1200);
+    const focused = await launcher.evaluate((el) => el === document.activeElement).catch(() => false);
+    if (!focused) {
+      ctx.fail('The popup launcher could not be reached: covered by the sidebar launcher, and Shift+Tab did not focus it.');
+      return;
+    }
+    await page.keyboard.press('Enter');
+    await sleep(1500);
+  }
+  if (!(await popup.isVisible().catch(() => false))) {
+    mark('error', 'popup did not open');
+    await sleep(2000);
+    ctx.fail('The popup did not open.');
     return;
   }
-  const before = await page.locator('copilot-popup copilot-chat-assistant-message').count();
-  await sendPrompt(page, 'Say hi from the popup in one short sentence.', { timeoutMs: 15000, inputSelector: 'copilot-popup textarea' });
-  await page
-    .waitForFunction((n) => document.querySelectorAll('copilot-popup copilot-chat-assistant-message').length > n, before, { timeout: 60000 })
-    .catch(() => {});
-  await sleep(3000);
-  const popupReply = (await lastReply(page, 'copilot-popup')).trim();
+  // The send button must be the popup's own: the default selector finds the inline chat's first, and
+  // a click there lands on the popup's backdrop and closes it.
+  await sendPrompt(page, 'Say hi from the popup in one short sentence.', {
+    timeoutMs: 15000,
+    inputSelector: 'copilot-popup textarea',
+    submitSelector: 'copilot-popup button[aria-label="Send message"]',
+  });
+  let popupReply = '';
+  for (let i = 0, stable = 0; i < 60 && stable < 3; i++) {
+    await sleep(1000);
+    const now = await popupLastReply(page);
+    stable = now && now === popupReply ? stable + 1 : 0;
+    popupReply = now;
+  }
   if (!popupReply) ctx.fail('The popup opened but the message got no reply in the popup.');
-  else await glideTo(page, page.locator('copilot-popup copilot-chat-assistant-message').last(), 2000);
+  else await glideTo(page, page.locator('copilot-popup copilot-chat-assistant-message').last(), 3000);
 };
 
 /** Multimodal attachments: attach the chart image, ask about it, the reply reads it. */
@@ -460,7 +489,37 @@ export const runHeadlessUiAction: PageActionHandler = async (page, config, _root
   await finish(page, config, ctx);
 };
 
-/** Threads Drawer: the drawer lists the conversation next to the chat. */
+/**
+ * Threads Drawer, "list, switch": New Conversation empties the chat, then a click on the earlier
+ * conversation brings its messages back. UI clicks only, no chat message. Returns what failed.
+ */
+async function switchInDrawer(page: Page, reply: string): Promise<string | undefined> {
+  const drawer = page.locator('copilotkit-threads-drawer').first(); // Playwright reads its open shadow root
+  // The conversation just held is the drawer's active row; its id finds it again among rows with the same name.
+  const active = drawer.locator('li[data-thread-id][aria-selected="true"]').first();
+  const id = await active.getAttribute('data-thread-id', { timeout: 15000 }).catch(() => null);
+  if (!id) return 'The drawer does not list the conversation just held as the active one.';
+  const messages = page.locator('copilot-chat-assistant-message');
+  mark('click', 'New Conversation');
+  await glideClick(page, drawer.locator('[part="new-thread-button"]').first());
+  const emptied = await messages.first().waitFor({ state: 'detached', timeout: 10000 }).then(() => true).catch(() => false);
+  await sleep(2500);
+  if (!emptied) return 'New Conversation did not start an empty chat.';
+  mark('click', 'earlier conversation');
+  await glideClick(page, drawer.locator(`li[data-thread-id="${id}"]`).first());
+  const flat = (s: string) => s.replace(/\s+/g, ' ').trim();
+  const want = flat(reply).slice(0, 40);
+  let back = false;
+  for (let i = 0; i < 40 && !back; i++) {
+    await sleep(500);
+    back = (await messages.allInnerTexts().catch(() => [] as string[])).some((t) => flat(t).includes(want));
+  }
+  if (!back) return 'Reopening the earlier conversation from the drawer did not bring its messages back.';
+  await glideTo(page, messages.last(), 3500);
+  return undefined;
+}
+
+/** Threads Drawer: the drawer lists the conversation next to the chat and switches between conversations. */
 export const runThreadsDrawerAction: PageActionHandler = async (page, config, _root, ctx) => {
   // The drawer is a Lit element (<copilotkit-threads-drawer>): its list lives in a shadow root, which
   // innerText on the Angular host never reads (the old check called a working drawer "empty").
@@ -480,6 +539,13 @@ export const runThreadsDrawerAction: PageActionHandler = async (page, config, _r
   if (!listed) {
     mark('error', 'drawer lists no conversation');
     ctx.fail('CopilotThreadsDrawer lists no conversation after a chat on agent "support".');
+  }
+  if (listed && reply) {
+    const problem = await switchInDrawer(page, reply);
+    if (problem) {
+      mark('error', problem);
+      ctx.fail(problem);
+    }
   }
   await sleep(2000);
 };
