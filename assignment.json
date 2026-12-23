@@ -360,7 +360,8 @@
    "status": "✅",
    "findings": [],
    "notes": [
-    "Note: selectedThreadId is never defined and the page never says the list needs a CopilotKit Intelligence runtime."
+    "Note: selectedThreadId is never defined and the page never says the list needs a CopilotKit Intelligence runtime.",
+    "Note: Clicking a saved chat only logs its id; you have to store the id and pass it to the chat's `threadId` yourself."
    ],
    "block": null,
    "links": [
