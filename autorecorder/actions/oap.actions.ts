@@ -696,22 +696,6 @@ export const runInterruptAction: PageActionHandler = async (page, config, _root,
     : decisionLost ? `The run resumed but the agent never saw the decision: "${decisionLost}"` : undefined);
 };
 
-/** WebMCP: the CopilotKit agent calls searchOrders; also note whether document.modelContext exists. */
-export const runWebmcpAction: PageActionHandler = async (page, config, _root, ctx) => {
-  const hasMc = await page.evaluate(() => 'modelContext' in document).catch(() => false);
-  if (!hasMc) ctx.warn('document.modelContext is not available in this browser (WebMCP needs the Chrome flag / origin trial); the mirror is not observable in the take.');
-  const msgCount = await sendPrompt(page, config.prompt, { timeoutMs: 15000 });
-  await settle(page, msgCount, ctx);
-  const reply = await lastReply(page);
-  await glideTo(page, page.locator('copilot-chat-assistant-message').last(), 2500);
-  const calls = await page.evaluate(() => (window as unknown as { __searchOrdersCalls?: string[] }).__searchOrdersCalls ?? []).catch(() => [] as string[]);
-  if (calls.length) ctx.warn(`searchOrders handler ran with: ${calls.join(', ')}`);
-  // The WebMCP feature is the browser-agent path; the CopilotKit agent path is the Frontend Tools page's.
-  if (!calls.length) ctx.fail("searchOrders was never called.");
-  else if (!/ORD-1001/i.test(reply)) ctx.warn(`searchOrders ran but its result never reached the reply: "${reply.slice(0, 160)}"`);
-  await finish(page, config, ctx);
-};
-
 /** Sub-agents: the supervisor delegates; the delegation log (state.delegations) fills in. */
 export const runSubagentsPageAction: PageActionHandler = async (page, config, root, ctx) => {
   const msgCount = await sendPrompt(page, config.prompt, { timeoutMs: 15000 });

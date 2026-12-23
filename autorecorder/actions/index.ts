@@ -35,9 +35,9 @@ import {
   runAgentReadonlyAction,
   runHitlPageAction,
   runInterruptAction,
-  runWebmcpAction,
   runSubagentsPageAction,
 } from './oap.actions';
+import { runWebmcpDevtoolsAction } from './webmcp-devtools';
 
 /** Keys are page ids from `config/pages.config.ts`. Doctor flags any orphans. */
 export const ACTION_MAP: Record<string, PageActionHandler> = {
@@ -47,7 +47,7 @@ export const ACTION_MAP: Record<string, PageActionHandler> = {
   'human-in-the-loop': runHitlPageAction,
   'use-interrupt': runInterruptAction,
   'headless-interrupts': runInterruptAction,
-  webmcp: runWebmcpAction,
+  webmcp: runWebmcpDevtoolsAction, // Chrome DevTools' WebMCP pane lists and runs searchOrders; no chat message
   'multi-agent-subagents': runSubagentsPageAction,
   'prebuilt-components': runPrebuiltAction,
   'multimodal-attachments': runAttachmentsAction,
