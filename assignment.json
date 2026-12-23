@@ -154,7 +154,7 @@
    "status": "✅",
    "findings": [],
    "notes": [
-    "Note: popup and sidebar mount together on one spot; mount one at a time."
+    "Note: the popup and sidebar launchers overlap, so clicking the popup launcher opens the sidebar; mount one at a time."
    ],
    "block": null,
    "links": [

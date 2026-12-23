@@ -144,9 +144,10 @@ export const PAGES = definePages([
     route: 'headless-threads',
     ideFile: 'frontend/src/app/features/threads/thread-list.component.ts',
     startLine: 1,
-    endLine: 45,
-    extraTabs: [{ filePath: 'frontend/src/app/features/headless-threads/headless-threads-demo.component.ts', startLine: 1, endLine: 32, addedText: '  readonly selectedThreadId = signal<string | undefined>(undefined); // HARNESS: never defined on the page' }],
-    prompt: 'Hi! Give me a one-line tip for learning a new language.',
+    endLine: 48,
+    ideAddedText: ['readonly threadSelected = output<string>();', 'this.threadSelected.emit(threadId);'],
+    extraTabs: [{ filePath: 'frontend/src/app/features/headless-threads/headless-threads-demo.component.ts', startLine: 1, endLine: 32, addedText: ['(threadSelected)="selectedThreadId.set($event)"', 'readonly selectedThreadId = signal<string | undefined>(undefined);'] }],
+    prompt: 'Tell me one short fact about otters.',
     waitAfterPromptMs: 3000,
   },
   // Frontend Tools + Generative UI (2026-11-18).

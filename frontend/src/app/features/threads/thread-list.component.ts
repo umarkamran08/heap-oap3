@@ -1,10 +1,11 @@
 // threads : custom thread list start
 /**
- * "For a custom thread list, use injectThreads", verbatim.
+ * "For a custom thread list, use injectThreads", verbatim except the lines marked HARNESS.
  * https://docs.copilotkit.ai/angular/ag2/guides/threads-memory-attachments-headless
  */
 
 import { Component } from '@angular/core';
+import { output } from '@angular/core'; // added for this demo, not in the doc (HARNESS)
 import { injectThreads } from '@copilotkit/angular';
 
 @Component({
@@ -36,10 +37,12 @@ export class ThreadListComponent {
     limit: 20,
   });
   // threads : inject threads end
+  readonly threadSelected = output<string>(); // added for this demo, not in the doc (HARNESS)
 
   protected select(threadId: string): void {
     // Store this id and bind it to CopilotChat's threadId input.
     console.log(threadId);
+    this.threadSelected.emit(threadId); // added for this demo, not in the doc (HARNESS)
   }
 }
 // threads : custom thread list end
