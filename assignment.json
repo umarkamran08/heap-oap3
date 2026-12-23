@@ -113,9 +113,9 @@
     {
      "text": "Not Working",
      "clip": "OAP-angular-01-Quickstart",
-     "loom": "https://www.loom.com/share/81d2b92b94ef4e669525bb801ba04734",
+     "loom": "https://www.loom.com/share/feedc2b20a95412daf79845f8e28c224",
      "narration": "narration/scripts/OAP-angular-01-Quickstart.json",
-     "filmed": "2026-12-22"
+     "filmed": "2026-12-23"
     }
    ],
    "review": {
@@ -161,9 +161,9 @@
     {
      "text": "Prebuilt Components - Angular",
      "clip": "OAP-angular-02-PrebuiltComponents",
-     "loom": "https://www.loom.com/share/5f1cb0fba42544ba80bf27b771e07c3d",
+     "loom": "https://www.loom.com/share/ac79e1178ba3425fb1d342676f7fcc1e",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-23"
     }
    ],
    "review": {
@@ -337,9 +337,9 @@
     {
      "text": "Threads Drawer - Angular",
      "clip": "OAP-angular-08-ThreadsDrawer",
-     "loom": "https://www.loom.com/share/436a96c0f2844f129ef6b91d532e1d15",
+     "loom": "https://www.loom.com/share/956a4f104862447bb6000a5d56d6a9ca",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-23"
     }
    ],
    "review": {
@@ -367,9 +367,9 @@
     {
      "text": "Headless Threads - JS",
      "clip": "OAP-angular-09-HeadlessThreads",
-     "loom": "https://www.loom.com/share/88860bbc271d47f58b4a93960c13c7dc",
+     "loom": "https://www.loom.com/share/fd33fa4581764ab387305b0555ae5f0d",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-23"
     }
    ],
    "review": {
@@ -455,9 +455,9 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-12-GenUiToolRendering",
-     "loom": "https://www.loom.com/share/84f77d99d3ab4431b5fd28f6b09a2788",
+     "loom": "https://www.loom.com/share/49797a8bfe7343acb5733041c5e37111",
      "narration": "narration/scripts/OAP-angular-12-GenUiToolRendering.json",
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-23"
     }
    ],
    "review": {
@@ -507,9 +507,9 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-13-A2ui",
-     "loom": "https://www.loom.com/share/dc4ab89eb6b440e288701f564d84cb19",
+     "loom": "https://www.loom.com/share/7027b5798aa14b41bd62725214d45e24",
      "narration": "narration/scripts/OAP-angular-13-A2ui.json",
-     "filmed": "2026-12-22"
+     "filmed": "2026-12-23"
     }
    ],
    "review": {
@@ -559,9 +559,9 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-14-McpApps",
-     "loom": "https://www.loom.com/share/f2597b9bff454da89c7508e9751da093",
+     "loom": "https://www.loom.com/share/d97cec7d1d934aa0a027b008dd476343",
      "narration": "narration/scripts/OAP-angular-14-McpApps.json",
-     "filmed": "2026-12-22"
+     "filmed": "2026-12-23"
     }
    ],
    "review": {
@@ -611,9 +611,9 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-15-OpenGenerativeUi",
-     "loom": "https://www.loom.com/share/97ae5dad1e1e4d9a8e10cab5a90072b9",
+     "loom": "https://www.loom.com/share/68a446c3d8e04b04b0716c39d8b9e2fc",
      "narration": "narration/scripts/OAP-angular-15-OpenGenerativeUi.json",
-     "filmed": "2026-12-22"
+     "filmed": "2026-12-23"
     }
    ],
    "review": {
@@ -663,9 +663,9 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-16-SharedState",
-     "loom": "https://www.loom.com/share/539fc5c32fc54785be286f8f982e73f3",
+     "loom": "https://www.loom.com/share/dbdf9367dd3b4f8492e8501b8d48093e",
      "narration": "narration/scripts/OAP-angular-16-SharedState.json",
-     "filmed": "2026-12-22"
+     "filmed": "2026-12-23"
     }
    ],
    "review": {
@@ -772,9 +772,9 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-19-UseInterrupt",
-     "loom": "https://www.loom.com/share/7c4d23d7c0b54c758859db113bc4d1e8",
+     "loom": "https://www.loom.com/share/bdef66a43ff2456281704b426764de9e",
      "narration": "narration/scripts/OAP-angular-19-UseInterrupt.json",
-     "filmed": "2026-12-22"
+     "filmed": "2026-12-23"
     }
    ],
    "review": {
@@ -824,9 +824,9 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-20-HeadlessInterrupts",
-     "loom": "https://www.loom.com/share/d986d0ab20f84f4f91d66a3616c6c231",
+     "loom": "https://www.loom.com/share/829a674fe1334f3eb578f56a733a1e5c",
      "narration": "narration/scripts/OAP-angular-20-HeadlessInterrupts.json",
-     "filmed": "2026-12-22"
+     "filmed": "2026-12-23"
     }
    ],
    "review": {
@@ -872,9 +872,9 @@
     {
      "text": "WebMCP - Angular",
      "clip": "OAP-angular-21-WebMcp",
-     "loom": "https://www.loom.com/share/ab76e50d5b5947cfa2dd4bd96c364d8e",
+     "loom": "https://www.loom.com/share/3a9f85471cb44161b52692e38a4fa773",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-23"
     }
    ],
    "review": {
@@ -904,9 +904,9 @@
     {
      "text": "Issue",
      "clip": "OAP-angular-22-SubAgents",
-     "loom": "https://www.loom.com/share/f1e0dae771e3423485c146fa7b08980f",
+     "loom": "https://www.loom.com/share/9a75c628fb89405ca62732088f30627f",
      "narration": "narration/scripts/OAP-angular-22-SubAgents.json",
-     "filmed": "2026-12-22"
+     "filmed": "2026-12-23"
     }
    ],
    "review": {
