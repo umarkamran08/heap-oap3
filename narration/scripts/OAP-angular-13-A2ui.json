@@ -10,15 +10,19 @@
   },
   {
    "at": "evidence",
-   "text": "So the chat should show components from your own catalog, and this line passes in a product catalog. But, uh, the page never shows us that catalog."
+   "text": "The agent should build its UI from a catalog that you define."
   },
   {
    "at": "evidence#2",
-   "text": "And right here it says that without one, A2UI stays off. So if you just follow this page, no component shows up."
+   "text": "And here you pass in product catalog. But, uh, the page never creates it."
+  },
+  {
+   "at": "evidence#3",
+   "text": "The only one it creates is just called catalog, and it's a different example, a badge and a panel."
   },
   {
    "at": "+",
-   "text": "So please add that product catalog to the page. Thank you."
+   "text": "And without a catalog, A2UI stays off, so you only get text. Please add the code for product catalog. Thank you."
   }
  ]
 }

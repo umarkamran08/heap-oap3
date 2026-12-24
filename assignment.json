@@ -523,13 +523,23 @@
     "level": 1,
     "evidence": [
      {
-      "text": "catalog: productCatalog,",
-      "caption": "productCatalog is never defined anywhere on the page"
+      "text": "A2UI renders the agent's UI in Angular chat from a catalog that you define.",
+      "select": "from a catalog that you define",
+      "caption": "The promise"
      },
      {
-      "text": "A catalog is required: without one, A2UI stays off",
-      "select": "A catalog is required: without one, A2UI stays off",
-      "caption": "What happens without the catalog"
+      "text": "catalog: productCatalog,",
+      "select": "catalog: productCatalog,",
+      "caption": "productCatalog is never defined anywhere on the page (FINDINGS.md #6)"
+     },
+     {
+      "text": "const catalog = createAngularCatalog(",
+      "select": "const catalog",
+      "caption": "The only catalog the page creates has another name",
+      "endAt": {
+       "text": "A catalog is required: without one, A2UI stays off",
+       "select": "without one, A2UI stays off"
+      }
      }
     ],
     "note": [
